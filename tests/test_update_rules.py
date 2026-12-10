@@ -47,6 +47,17 @@ class URLTests(unittest.TestCase):
             },
         )
 
+    def test_user_requested_hosts_are_exact_domain_rules(self):
+        exact = {"play.dyttzyv.com", "hshw-dts.videocc.net"}
+        self.assertEqual(
+            update_rules.format_rule("play.dyttzyv.com", "playback", exact),
+            "DOMAIN,play.dyttzyv.com",
+        )
+        self.assertEqual(
+            update_rules.format_rule("hshw-dts.videocc.net", "playback", exact),
+            "DOMAIN,hshw-dts.videocc.net",
+        )
+
     def test_text_urls_need_playback_or_api_context(self):
         self.assertEqual(update_rules.parse_config(
             b"general https://unrelated.example/about\nstream https://cdn.media.net/movie.m3u8"
