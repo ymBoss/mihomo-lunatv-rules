@@ -1,6 +1,12 @@
 name: Update LunaTV domain rules
 
 on:
+  push:
+    branches:
+      - main
+    paths:
+      - "rules/lunatv.list"
+      - ".github/workflows/update-rules.yml"
   schedule:
     - cron: "17 2 * * *"
   workflow_dispatch:
@@ -31,6 +37,14 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python scripts/update_rules.py
+
+      - name: Verify published raw subscription
+        env:
+          RULES_URL: https://raw.githubusercontent.com/ymBoss/mihomo-lunatv-rules/main/rules/lunatv.list
+        run: |
+          status=$(curl --silent --show-error --location --retry 5 --retry-all-errors --retry-delay 2 --output /dev/null --write-out "%{http_code}" "$RULES_URL")
+          echo "Raw subscription HTTP status: $status"
+          test "$status" = "200"
 
       - name: Commit changed rules
         run: |
