@@ -1,0 +1,9 @@
+{
+  "description": "Curated public seed configurations; the updater also discovers public GitHub repositories daily.",
+  "seeds": [
+    {"repo": "xingheyewang/tvbox-config", "branch": "main", "path": "config/sources.json"},
+    {"repo": "lbr498462614/tvbox-config", "branch": "main", "path": "tvbox-clean.json"},
+    {"repo": "hkuc/tvbox-config", "branch": "main", "path": "tv/0/Dong-learn9_tvbox2.json"},
+    {"repo": "Leingy/tvbox-config", "branch": "main", "path": "tvbox.json"}
+  ]
+}

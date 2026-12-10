@@ -1,0 +1,15 @@
+# Public source configuration records (no credentials or tokens)
+ok	281049519/tvbox-live-config	config.json	https://api.github.com/repos/281049519/tvbox-live-config/contents/config.json?ref=main
+ok	Leingy/tvbox-config	tvbox.json	https://api.github.com/repos/Leingy/tvbox-config/contents/tvbox.json?ref=main
+ok	hkuc/tvbox-config	tv/0/Dong-learn9_tvbox2.json	https://api.github.com/repos/hkuc/tvbox-config/contents/tv/0/Dong-learn9_tvbox2.json?ref=main
+ok	jovian-zhibai/tvbox-sync-config	config/sources.json	https://api.github.com/repos/jovian-zhibai/tvbox-sync-config/contents/config/sources.json?ref=main
+ok	jovian-zhibai/tvbox-sync-config	output/tvbox443.json	https://api.github.com/repos/jovian-zhibai/tvbox-sync-config/contents/output/tvbox443.json?ref=main
+ok	lbr498462614/tvbox-config	tvbox-clean.json	https://api.github.com/repos/lbr498462614/tvbox-config/contents/tvbox-clean.json?ref=main
+ok	lbr498462614/tvbox-config	tvbox-spider.json	https://api.github.com/repos/lbr498462614/tvbox-config/contents/tvbox-spider.json?ref=main
+ok	qianqikun/LunaTV-config	LunaTV-config.json	https://api.github.com/repos/qianqikun/LunaTV-config/contents/LunaTV-config.json?ref=main
+ok	tw-lewis/tvbox-gen-configs	dist/tvbox.json	https://api.github.com/repos/tw-lewis/tvbox-gen-configs/contents/dist/tvbox.json?ref=main
+ok	xandy0209/tv-config	LunaTV-config.json	https://api.github.com/repos/xandy0209/tv-config/contents/LunaTV-config.json?ref=main
+ok	xinbutianya/tvbox	config.json	https://api.github.com/repos/xinbutianya/tvbox/contents/config.json?ref=main
+ok	xingheyewang/tvbox-config	config/sources.json	https://api.github.com/repos/xingheyewang/tvbox-config/contents/config/sources.json?ref=main
+ok	zhw350442248/tvbox-source	hpp-bridge/dist/tvbox-hpp.json	https://api.github.com/repos/zhw350442248/tvbox-source/contents/hpp-bridge/dist/tvbox-hpp.json?ref=main
+ok	zhw350442248/tvbox-source	tvbox-config-full.json	https://api.github.com/repos/zhw350442248/tvbox-source/contents/tvbox-config-full.json?ref=main
