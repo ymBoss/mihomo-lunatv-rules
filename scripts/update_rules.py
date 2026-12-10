@@ -211,6 +211,11 @@ def domain_ok(domain: str) -> bool:
         return False
 
 
+def format_rule(host: str, kind: str, manual_exact_hosts: set[str]) -> str:
+    prefix = "DOMAIN," if kind == "api" or host in manual_exact_hosts else "DOMAIN-SUFFIX,"
+    return prefix + host
+
+
 def write_atomic(path: Path, content: str) -> None:
     temporary = path.with_suffix(path.suffix + ".tmp")
     temporary.write_text(content, encoding="utf-8")
@@ -264,10 +269,21 @@ def main() -> int:
 
     provenance: dict[tuple[str, str], set[str]] = defaultdict(set)
     discovered_hosts: set[str] = set()
+    manual_exact_hosts: set[str] = set()
     for label, raw in successes:
         for host, kind, key_path in parse_config(raw):
             provenance[(host, kind)].add(label)
             discovered_hosts.add(host)
+    for item in config.get("manual_domains", []):
+        raw_host = str(item.get("domain", "")).strip()
+        parsed = clean_url("https://" + raw_host)
+        kind = item.get("kind", "playback")
+        if not parsed or parsed[1] or kind not in {"api", "playback", "image"}:
+            raise ValueError(f"Invalid manual domain entry: {raw_host!r}")
+        host = parsed[0]
+        provenance[(host, kind)].add("manual:user-request")
+        discovered_hosts.add(host)
+        manual_exact_hosts.add(host)
     if not provenance:
         raise RuntimeError("No valid API, playback, or image domains extracted; keeping previous rules")
 
@@ -292,14 +308,15 @@ def main() -> int:
     OUT.mkdir(parents=True, exist_ok=True)
     rules = []
     for (host, kind), _ in sorted(provenance.items()):
-        # API hosts are deliberately exact; CDN/image hosts use suffix matching for
-        # their subdomains without promoting them to the entire registrable domain.
-        prefix = "DOMAIN," if kind == "api" else "DOMAIN-SUFFIX,"
-        rules.append(prefix + host)
+        # API hosts and user-requested exact hosts stay exact; other resource hosts
+        # use suffix matching only at the observed hostname, not the registrable root.
+        rules.append(format_rule(host, kind, manual_exact_hosts))
     domain_lines = []
     for (host, kind), source_labels in sorted(provenance.items()):
         domain_lines.append(f"{host}\t{kind}\t" + ", ".join(sorted(source_labels)))
     source_lines = ["# Public source configuration records (no credentials or tokens)"]
+    for item in config.get("manual_domains", []):
+        source_lines.append(f"manual\t{item['kind']}\t{item['domain']}\tuser-request")
     for item in sorted(entries.values(), key=lambda row: (row["repo"], row["path"])):
         # Deliberately record repo file references, never content URLs/query credentials.
         source_lines.append(f"{item['status']}\t{item['repo']}\t{item['path']}\t{item['url']}")

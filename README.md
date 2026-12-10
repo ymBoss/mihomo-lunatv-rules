@@ -9,7 +9,7 @@
 - `rules/lunatv.list`：Mihomo 可直接订阅的纯文本规则。
 - `rules/sources.txt`：本轮扫描到的公开来源文件及状态。
 - `rules/domains.txt`：域名、分类和发现它的来源，便于追溯。
-- `sources.json`：少量人工挑选的公开种子配置；脚本还会通过 GitHub 公共 API 每日发现相关仓库中的候选配置文件。
+- `sources.json`：少量人工挑选的公开种子配置、明确请求加入的手工域名；脚本还会通过 GitHub 公共 API 每日发现相关仓库中的候选配置文件。
 - `scripts/update_rules.py`：采集、提取、规范化、校验及输出脚本。
 
 规则行示例：
