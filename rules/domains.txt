@@ -1,149 +1,186 @@
 11.112114.xyz	image	lbr498462614/tvbox-config/tvbox-clean.json
-155api.com	api	hafrey1/LunaTV-config/LunaTV-config.json, xandy0209/tv-config/LunaTV-config.json
-360zy.com	api	hkuc/tvbox-config/tv/0/Dong-learn9_tvbox2.json, lbr498462614/tvbox-config/tvbox-clean.json
-360zyzz.com	api	hafrey1/LunaTV-config/LunaTV-config.json, joneylee1978-lab/my-tvbox-config/tvbox_test.json, xandy0209/tv-config/LunaTV-config.json
+155api.com	api	AndreFamiglietti/LunaTV-config/LunaTV-config.json, TreasureBoy99/LunaTV-config/LunaTV-config.json, lixu33011/LunaTV-config/LunaTV-config.json, tel9980/LunaTV-config/LunaTV-config.json, zhw350442248/tvbox-source/tvbox-config-full.json
+360zy.com	api	AndreFamiglietti/LunaTV-config/LunaTV-config.json, hkuc/tvbox-config/tv/0/Dong-learn9_tvbox2.json, lbr498462614/tvbox-config/tvbox-clean.json, tel9980/LunaTV-config/LunaTV-config.json, tw-lewis/tvbox-gen-configs/dist/tvbox.json, zhw350442248/tvbox-source/tvbox-config-full.json
+360zyzz.com	api	TreasureBoy99/LunaTV-config/LunaTV-config.json, lixu33011/LunaTV-config/LunaTV-config.json, tel9980/LunaTV-config/LunaTV-config.json, tw-lewis/tvbox-gen-configs/dist/tvbox.json
 6.789bh.com	playback	Leingy/tvbox-config/tvbox.json
-91md.me	api	hafrey1/LunaTV-config/LunaTV-config.json, xandy0209/tv-config/LunaTV-config.json
+91jpzyw.com	api	AndreFamiglietti/LunaTV-config/LunaTV-config.json, zhw350442248/tvbox-source/tvbox-config-full.json
+91md.me	api	AndreFamiglietti/LunaTV-config/LunaTV-config.json, TreasureBoy99/LunaTV-config/LunaTV-config.json, lixu33011/LunaTV-config/LunaTV-config.json, tel9980/LunaTV-config/LunaTV-config.json, zhw350442248/tvbox-source/tvbox-config-full.json
 alist.xn--z7x900a.live	api	Leingy/tvbox-config/tvbox.json
-aosikazy.com	api	hafrey1/LunaTV-config/LunaTV-config.json, xandy0209/tv-config/LunaTV-config.json
-api.apibdzy.com	api	Leingy/tvbox-config/tvbox.json, cyccdma-jim/cinema-config/config.json, joneylee1978-lab/my-tvbox-config/tvbox_test.json, joneylee1978-lab/my-tvbox-config/tvbox_windows_http_only.json, lbr498462614/tvbox-config/tvbox-clean.json
-api.ddapi.cc	api	hafrey1/LunaTV-config/LunaTV-config.json, lbr498462614/tvbox-config/tvbox-clean.json, xandy0209/tv-config/LunaTV-config.json
-api.douapi.cc	api	hafrey1/LunaTV-config/LunaTV-config.json, xandy0209/tv-config/LunaTV-config.json
-api.ffzyapi.com	api	cyccdma-jim/cinema-config/config.json, hafrey1/LunaTV-config/LunaTV-config.json, xandy0209/tv-config/LunaTV-config.json
-api.guangsuapi.com	api	Leingy/tvbox-config/tvbox.json, hafrey1/LunaTV-config/LunaTV-config.json, lbr498462614/tvbox-config/tvbox-clean.json, xandy0209/tv-config/LunaTV-config.json
+aosikazy.com	api	AndreFamiglietti/LunaTV-config/LunaTV-config.json, TreasureBoy99/LunaTV-config/LunaTV-config.json, lixu33011/LunaTV-config/LunaTV-config.json, tel9980/LunaTV-config/LunaTV-config.json, zhw350442248/tvbox-source/tvbox-config-full.json
+api.1080zyku.com	api	tel9980/LunaTV-config/LunaTV-config.json
+api.apibdzy.com	api	Leingy/tvbox-config/tvbox.json, lbr498462614/tvbox-config/tvbox-clean.json, tw-lewis/tvbox-gen-configs/dist/tvbox.json
+api.bwzyz.com	api	zhw350442248/tvbox-source/tvbox-config-full.json
+api.bwzyz.com	playback	AndreFamiglietti/LunaTV-config/LunaTV-config.json, TreasureBoy99/LunaTV-config/LunaTV-config.json, lixu33011/LunaTV-config/LunaTV-config.json
+api.ddapi.cc	api	AndreFamiglietti/LunaTV-config/LunaTV-config.json, TreasureBoy99/LunaTV-config/LunaTV-config.json, lbr498462614/tvbox-config/tvbox-clean.json, lixu33011/LunaTV-config/LunaTV-config.json, tel9980/LunaTV-config/LunaTV-config.json, zhw350442248/tvbox-source/tvbox-config-full.json
+api.douapi.cc	api	AndreFamiglietti/LunaTV-config/LunaTV-config.json, TreasureBoy99/LunaTV-config/LunaTV-config.json, lixu33011/LunaTV-config/LunaTV-config.json, tel9980/LunaTV-config/LunaTV-config.json, tw-lewis/tvbox-gen-configs/dist/tvbox.json, zhw350442248/tvbox-source/tvbox-config-full.json
+api.ffzyapi.com	api	AndreFamiglietti/LunaTV-config/LunaTV-config.json, TreasureBoy99/LunaTV-config/LunaTV-config.json, lixu33011/LunaTV-config/LunaTV-config.json, tel9980/LunaTV-config/LunaTV-config.json, tw-lewis/tvbox-gen-configs/dist/tvbox.json, zhw350442248/tvbox-source/tvbox-config-full.json
+api.guangsuapi.com	api	AndreFamiglietti/LunaTV-config/LunaTV-config.json, Leingy/tvbox-config/tvbox.json, TreasureBoy99/LunaTV-config/LunaTV-config.json, lbr498462614/tvbox-config/tvbox-clean.json, lixu33011/LunaTV-config/LunaTV-config.json, tel9980/LunaTV-config/LunaTV-config.json, zhw350442248/tvbox-source/tvbox-config-full.json
 api.heiapi.cc	api	lbr498462614/tvbox-config/tvbox-clean.json
-api.maoyanapi.top	api	hafrey1/LunaTV-config/LunaTV-config.json, lbr498462614/tvbox-config/tvbox-clean.json, xandy0209/tv-config/LunaTV-config.json
+api.maoyanapi.top	api	AndreFamiglietti/LunaTV-config/LunaTV-config.json, TreasureBoy99/LunaTV-config/LunaTV-config.json, lbr498462614/tvbox-config/tvbox-clean.json, lixu33011/LunaTV-config/LunaTV-config.json, tw-lewis/tvbox-gen-configs/dist/tvbox.json, zhw350442248/tvbox-source/tvbox-config-full.json
+api.niuniuzy.me	api	tel9980/LunaTV-config/LunaTV-config.json
+api.okzyw.net	api	tel9980/LunaTV-config/LunaTV-config.json
+api.sexnguon.com	api	AndreFamiglietti/LunaTV-config/LunaTV-config.json, zhw350442248/tvbox-source/tvbox-config-full.json
+api.souavzy.vip	api	AndreFamiglietti/LunaTV-config/LunaTV-config.json, tel9980/LunaTV-config/LunaTV-config.json, zhw350442248/tvbox-source/tvbox-config-full.json
 api.tyun77.cn	playback	Leingy/tvbox-config/tvbox.json, lbr498462614/tvbox-config/tvbox-clean.json
-api.ukuapi88.com	api	hafrey1/LunaTV-config/LunaTV-config.json, xandy0209/tv-config/LunaTV-config.json
+api.ukuapi.com	api	tel9980/LunaTV-config/LunaTV-config.json
+api.ukuapi88.com	api	AndreFamiglietti/LunaTV-config/LunaTV-config.json, TreasureBoy99/LunaTV-config/LunaTV-config.json, lixu33011/LunaTV-config/LunaTV-config.json, tel9980/LunaTV-config/LunaTV-config.json, tw-lewis/tvbox-gen-configs/dist/tvbox.json, zhw350442248/tvbox-source/tvbox-config-full.json
 api.wpsseo.cn	playback	Leingy/tvbox-config/tvbox.json, lbr498462614/tvbox-config/tvbox-clean.json
-api.wujinapi.com	api	hafrey1/LunaTV-config/LunaTV-config.json, lbr498462614/tvbox-config/tvbox-clean.json, xandy0209/tv-config/LunaTV-config.json
-api.wujinapi.me	api	hafrey1/LunaTV-config/LunaTV-config.json, xandy0209/tv-config/LunaTV-config.json
-api.wujinapi.net	api	joneylee1978-lab/my-tvbox-config/tvbox_test.json, joneylee1978-lab/my-tvbox-config/tvbox_windows_http_only.json, lbr498462614/tvbox-config/tvbox-clean.json
-api.wwzy.tv	api	hafrey1/LunaTV-config/LunaTV-config.json, xandy0209/tv-config/LunaTV-config.json
-api.xiaojizy.live	api	hafrey1/LunaTV-config/LunaTV-config.json, xandy0209/tv-config/LunaTV-config.json
-api.xinlangapi.com	api	Leingy/tvbox-config/tvbox.json, hafrey1/LunaTV-config/LunaTV-config.json, lbr498462614/tvbox-config/tvbox-clean.json, xandy0209/tv-config/LunaTV-config.json
+api.wsyzy.net	api	tel9980/LunaTV-config/LunaTV-config.json
+api.wujinapi.cc	api	tel9980/LunaTV-config/LunaTV-config.json
+api.wujinapi.com	api	AndreFamiglietti/LunaTV-config/LunaTV-config.json, TreasureBoy99/LunaTV-config/LunaTV-config.json, lbr498462614/tvbox-config/tvbox-clean.json, lixu33011/LunaTV-config/LunaTV-config.json, tel9980/LunaTV-config/LunaTV-config.json, zhw350442248/tvbox-source/tvbox-config-full.json
+api.wujinapi.me	api	AndreFamiglietti/LunaTV-config/LunaTV-config.json, TreasureBoy99/LunaTV-config/LunaTV-config.json, lixu33011/LunaTV-config/LunaTV-config.json, tel9980/LunaTV-config/LunaTV-config.json, tw-lewis/tvbox-gen-configs/dist/tvbox.json, zhw350442248/tvbox-source/tvbox-config-full.json
+api.wujinapi.net	api	lbr498462614/tvbox-config/tvbox-clean.json, tel9980/LunaTV-config/LunaTV-config.json
+api.wwzy.tv	api	AndreFamiglietti/LunaTV-config/LunaTV-config.json, TreasureBoy99/LunaTV-config/LunaTV-config.json, lixu33011/LunaTV-config/LunaTV-config.json, zhw350442248/tvbox-source/tvbox-config-full.json
+api.xiaojizy.live	api	AndreFamiglietti/LunaTV-config/LunaTV-config.json, TreasureBoy99/LunaTV-config/LunaTV-config.json, lixu33011/LunaTV-config/LunaTV-config.json, tel9980/LunaTV-config/LunaTV-config.json, zhw350442248/tvbox-source/tvbox-config-full.json
+api.xinlangapi.com	api	AndreFamiglietti/LunaTV-config/LunaTV-config.json, Leingy/tvbox-config/tvbox.json, TreasureBoy99/LunaTV-config/LunaTV-config.json, lbr498462614/tvbox-config/tvbox-clean.json, lixu33011/LunaTV-config/LunaTV-config.json, tel9980/LunaTV-config/LunaTV-config.json, tw-lewis/tvbox-gen-configs/dist/tvbox.json, zhw350442248/tvbox-source/tvbox-config-full.json
+api.yparse.com	playback	tel9980/LunaTV-config/LunaTV-config.json
 api.yyzy-tv.vip	api	lbr498462614/tvbox-config/tvbox-clean.json
-api.yzzy-api.com	api	hafrey1/LunaTV-config/LunaTV-config.json, xandy0209/tv-config/LunaTV-config.json
-api.zuidapi.com	api	hafrey1/LunaTV-config/LunaTV-config.json, joneylee1978-lab/my-tvbox-config/tvbox_test.json, joneylee1978-lab/my-tvbox-config/tvbox_windows_http_only.json, xandy0209/tv-config/LunaTV-config.json
-apidanaizi.com	api	hafrey1/LunaTV-config/LunaTV-config.json, xandy0209/tv-config/LunaTV-config.json
-apilj.com	api	hafrey1/LunaTV-config/LunaTV-config.json, xandy0209/tv-config/LunaTV-config.json
-apilsbzy1.com	api	hafrey1/LunaTV-config/LunaTV-config.json, xandy0209/tv-config/LunaTV-config.json
-apiyutu.com	api	hafrey1/LunaTV-config/LunaTV-config.json, xandy0209/tv-config/LunaTV-config.json
+api.yzzy-api.com	api	AndreFamiglietti/LunaTV-config/LunaTV-config.json, TreasureBoy99/LunaTV-config/LunaTV-config.json, lixu33011/LunaTV-config/LunaTV-config.json, tel9980/LunaTV-config/LunaTV-config.json, tw-lewis/tvbox-gen-configs/dist/tvbox.json, zhw350442248/tvbox-source/tvbox-config-full.json
+api.zuidapi.com	api	AndreFamiglietti/LunaTV-config/LunaTV-config.json, TreasureBoy99/LunaTV-config/LunaTV-config.json, lixu33011/LunaTV-config/LunaTV-config.json, tel9980/LunaTV-config/LunaTV-config.json, tw-lewis/tvbox-gen-configs/dist/tvbox.json, zhw350442248/tvbox-source/tvbox-config-full.json
+apidanaizi.com	api	AndreFamiglietti/LunaTV-config/LunaTV-config.json, TreasureBoy99/LunaTV-config/LunaTV-config.json, lixu33011/LunaTV-config/LunaTV-config.json, tel9980/LunaTV-config/LunaTV-config.json, zhw350442248/tvbox-source/tvbox-config-full.json
+apilj.com	api	AndreFamiglietti/LunaTV-config/LunaTV-config.json, TreasureBoy99/LunaTV-config/LunaTV-config.json, lixu33011/LunaTV-config/LunaTV-config.json, tel9980/LunaTV-config/LunaTV-config.json, zhw350442248/tvbox-source/tvbox-config-full.json
+apilsbzy1.com	api	AndreFamiglietti/LunaTV-config/LunaTV-config.json, TreasureBoy99/LunaTV-config/LunaTV-config.json, lixu33011/LunaTV-config/LunaTV-config.json, tel9980/LunaTV-config/LunaTV-config.json, zhw350442248/tvbox-source/tvbox-config-full.json
+apiyutu.com	api	AndreFamiglietti/LunaTV-config/LunaTV-config.json, TreasureBoy99/LunaTV-config/LunaTV-config.json, lixu33011/LunaTV-config/LunaTV-config.json, tel9980/LunaTV-config/LunaTV-config.json, tw-lewis/tvbox-gen-configs/dist/tvbox.json, zhw350442248/tvbox-source/tvbox-config-full.json
 app.bfzyapi.com	api	Leingy/tvbox-config/tvbox.json
 bd.jx.cn	playback	Leingy/tvbox-config/tvbox.json, lbr498462614/tvbox-config/tvbox-clean.json
-beiyong.slapibf.com	api	hafrey1/LunaTV-config/LunaTV-config.json, xandy0209/tv-config/LunaTV-config.json
-bfzyapi.com	api	Leingy/tvbox-config/tvbox.json, cyccdma-jim/cinema-config/config.json, hafrey1/LunaTV-config/LunaTV-config.json, lbr498462614/tvbox-config/tvbox-clean.json, xandy0209/tv-config/LunaTV-config.json
-caiji.dyttzyapi.com	api	Leingy/tvbox-config/tvbox.json, hafrey1/LunaTV-config/LunaTV-config.json, lbr498462614/tvbox-config/tvbox-clean.json, xandy0209/tv-config/LunaTV-config.json
-caiji.kuaichezy.org	api	hafrey1/LunaTV-config/LunaTV-config.json, xandy0209/tv-config/LunaTV-config.json
-caiji.maotaizy.cc	api	hafrey1/LunaTV-config/LunaTV-config.json, lbr498462614/tvbox-config/tvbox-clean.json, xandy0209/tv-config/LunaTV-config.json
-caiji.moduapi.cc	api	hafrey1/LunaTV-config/LunaTV-config.json, xandy0209/tv-config/LunaTV-config.json
-caiji.semaozy.net	api	hafrey1/LunaTV-config/LunaTV-config.json, xandy0209/tv-config/LunaTV-config.json
+beiyong.slapibf.com	api	AndreFamiglietti/LunaTV-config/LunaTV-config.json, TreasureBoy99/LunaTV-config/LunaTV-config.json, lixu33011/LunaTV-config/LunaTV-config.json, zhw350442248/tvbox-source/tvbox-config-full.json
+bfzyapi.com	api	AndreFamiglietti/LunaTV-config/LunaTV-config.json, Leingy/tvbox-config/tvbox.json, TreasureBoy99/LunaTV-config/LunaTV-config.json, lbr498462614/tvbox-config/tvbox-clean.json, lixu33011/LunaTV-config/LunaTV-config.json, tel9980/LunaTV-config/LunaTV-config.json, zhw350442248/tvbox-source/tvbox-config-full.json
+bhziyuan.com	api	tw-lewis/tvbox-gen-configs/dist/tvbox.json
+caiji.dyttzyapi.com	api	AndreFamiglietti/LunaTV-config/LunaTV-config.json, Leingy/tvbox-config/tvbox.json, TreasureBoy99/LunaTV-config/LunaTV-config.json, lbr498462614/tvbox-config/tvbox-clean.json, lixu33011/LunaTV-config/LunaTV-config.json, tel9980/LunaTV-config/LunaTV-config.json, tw-lewis/tvbox-gen-configs/dist/tvbox.json, zhw350442248/tvbox-source/tvbox-config-full.json
+caiji.kuaichezy.org	api	AndreFamiglietti/LunaTV-config/LunaTV-config.json, TreasureBoy99/LunaTV-config/LunaTV-config.json, lixu33011/LunaTV-config/LunaTV-config.json, tel9980/LunaTV-config/LunaTV-config.json, zhw350442248/tvbox-source/tvbox-config-full.json
+caiji.maotaizy.cc	api	AndreFamiglietti/LunaTV-config/LunaTV-config.json, TreasureBoy99/LunaTV-config/LunaTV-config.json, lbr498462614/tvbox-config/tvbox-clean.json, lixu33011/LunaTV-config/LunaTV-config.json, tel9980/LunaTV-config/LunaTV-config.json, zhw350442248/tvbox-source/tvbox-config-full.json
+caiji.moduapi.cc	api	AndreFamiglietti/LunaTV-config/LunaTV-config.json, TreasureBoy99/LunaTV-config/LunaTV-config.json, lixu33011/LunaTV-config/LunaTV-config.json, tel9980/LunaTV-config/LunaTV-config.json, zhw350442248/tvbox-source/tvbox-config-full.json
+caiji.semaozy.net	api	AndreFamiglietti/LunaTV-config/LunaTV-config.json, TreasureBoy99/LunaTV-config/LunaTV-config.json, lixu33011/LunaTV-config/LunaTV-config.json, zhw350442248/tvbox-source/tvbox-config-full.json
+cdn.dzzyapi.com	api	tel9980/LunaTV-config/LunaTV-config.json
 cdn.jsdmirror.com	api	Leingy/tvbox-config/tvbox.json
 cdn09022024.gitlink.org.cn	api	xycvip/tvbox-ysc-config/config/sources.json
-cj.lzcaiji.com	api	hafrey1/LunaTV-config/LunaTV-config.json, xandy0209/tv-config/LunaTV-config.json
-cj.lziapi.com	api	Leingy/tvbox-config/tvbox.json, cyccdma-jim/cinema-config/config.json, hafrey1/LunaTV-config/LunaTV-config.json, lbr498462614/tvbox-config/tvbox-clean.json, xandy0209/tv-config/LunaTV-config.json
-cj.rycjapi.com	api	hafrey1/LunaTV-config/LunaTV-config.json, xandy0209/tv-config/LunaTV-config.json
-cj.yayazy.net	api	hafrey1/LunaTV-config/LunaTV-config.json, xandy0209/tv-config/LunaTV-config.json
-ckzy.me	api	hafrey1/LunaTV-config/LunaTV-config.json, xandy0209/tv-config/LunaTV-config.json
+cj.ffzyapi.com	api	tel9980/LunaTV-config/LunaTV-config.json
+cj.lzcaiji.com	api	AndreFamiglietti/LunaTV-config/LunaTV-config.json, TreasureBoy99/LunaTV-config/LunaTV-config.json, lixu33011/LunaTV-config/LunaTV-config.json, tel9980/LunaTV-config/LunaTV-config.json, zhw350442248/tvbox-source/tvbox-config-full.json
+cj.lziapi.com	api	AndreFamiglietti/LunaTV-config/LunaTV-config.json, Leingy/tvbox-config/tvbox.json, TreasureBoy99/LunaTV-config/LunaTV-config.json, lbr498462614/tvbox-config/tvbox-clean.json, lixu33011/LunaTV-config/LunaTV-config.json, tel9980/LunaTV-config/LunaTV-config.json, zhw350442248/tvbox-source/tvbox-config-full.json
+cj.rycjapi.com	api	TreasureBoy99/LunaTV-config/LunaTV-config.json, lixu33011/LunaTV-config/LunaTV-config.json, tel9980/LunaTV-config/LunaTV-config.json, tw-lewis/tvbox-gen-configs/dist/tvbox.json, zhw350442248/tvbox-source/tvbox-config-full.json
+cj.yayazy.net	api	AndreFamiglietti/LunaTV-config/LunaTV-config.json, TreasureBoy99/LunaTV-config/LunaTV-config.json, lixu33011/LunaTV-config/LunaTV-config.json, tel9980/LunaTV-config/LunaTV-config.json, zhw350442248/tvbox-source/tvbox-config-full.json
+ckzy.me	api	AndreFamiglietti/LunaTV-config/LunaTV-config.json, TreasureBoy99/LunaTV-config/LunaTV-config.json, lixu33011/LunaTV-config/LunaTV-config.json, tel9980/LunaTV-config/LunaTV-config.json, zhw350442248/tvbox-source/tvbox-config-full.json
+collect.wolongzyw.com	api	zhw350442248/tvbox-source/tvbox-config-full.json
 d.kstore.space	api	Leingy/tvbox-config/tvbox.json
-dadiapi.com	api	hafrey1/LunaTV-config/LunaTV-config.json, xandy0209/tv-config/LunaTV-config.json
+dadiapi.com	api	AndreFamiglietti/LunaTV-config/LunaTV-config.json, TreasureBoy99/LunaTV-config/LunaTV-config.json, lixu33011/LunaTV-config/LunaTV-config.json, tel9980/LunaTV-config/LunaTV-config.json, zhw350442248/tvbox-source/tvbox-config-full.json
 down.nigx.cn	playback	Leingy/tvbox-config/tvbox.json
 epg.112114.xyz	image	Leingy/tvbox-config/tvbox.json
 ffzy.tv	api	Leingy/tvbox-config/tvbox.json, lbr498462614/tvbox-config/tvbox-clean.json
 ffzy1.tv	api	Leingy/tvbox-config/tvbox.json
-fhapi9.com	api	hafrey1/LunaTV-config/LunaTV-config.json, xandy0209/tv-config/LunaTV-config.json
+ffzy5.tv	api	tel9980/LunaTV-config/LunaTV-config.json, tw-lewis/tvbox-gen-configs/dist/tvbox.json
+fhapi9.com	api	AndreFamiglietti/LunaTV-config/LunaTV-config.json, TreasureBoy99/LunaTV-config/LunaTV-config.json, lixu33011/LunaTV-config/LunaTV-config.json, tel9980/LunaTV-config/LunaTV-config.json, zhw350442248/tvbox-source/tvbox-config-full.json
 files.catbox.moe	api	Leingy/tvbox-config/tvbox.json
+fqzy.me	api	tw-lewis/tvbox-gen-configs/dist/tvbox.json
 git.acwing.com	api	hkuc/tvbox-config/tv/0/Dong-learn9_tvbox2.json
 git.yylx.win	api	Leingy/tvbox-config/tvbox.json
-haiwaikan.com	api	cyccdma-jim/cinema-config/config.json
+haohuazy.com	api	tw-lewis/tvbox-gen-configs/dist/tvbox.json
 hhjx.hhplayer.com	playback	Leingy/tvbox-config/tvbox.json
-hhzyapi.com	api	Leingy/tvbox-config/tvbox.json, hafrey1/LunaTV-config/LunaTV-config.json, joneylee1978-lab/my-tvbox-config/tvbox_test.json, joneylee1978-lab/my-tvbox-config/tvbox_windows_http_only.json, xandy0209/tv-config/LunaTV-config.json
-hsckzy.xyz	api	hafrey1/LunaTV-config/LunaTV-config.json, xandy0209/tv-config/LunaTV-config.json
+hhzyapi.com	api	Leingy/tvbox-config/tvbox.json, TreasureBoy99/LunaTV-config/LunaTV-config.json, lixu33011/LunaTV-config/LunaTV-config.json, tel9980/LunaTV-config/LunaTV-config.json, tw-lewis/tvbox-gen-configs/dist/tvbox.json, zhw350442248/tvbox-source/tvbox-config-full.json
+hsckzy.xyz	api	AndreFamiglietti/LunaTV-config/LunaTV-config.json, TreasureBoy99/LunaTV-config/LunaTV-config.json, lixu33011/LunaTV-config/LunaTV-config.json, tel9980/LunaTV-config/LunaTV-config.json, zhw350442248/tvbox-source/tvbox-config-full.json
+hsckzy888.com	api	tel9980/LunaTV-config/LunaTV-config.json
 hshw-dts.videocc.net	playback	manual:user-request
 huayong.net	playback	Leingy/tvbox-config/tvbox.json, lbr498462614/tvbox-config/tvbox-clean.json
-ikunzyapi.com	api	Leingy/tvbox-config/tvbox.json, hafrey1/LunaTV-config/LunaTV-config.json, hkuc/tvbox-config/tv/0/Dong-learn9_tvbox2.json, xandy0209/tv-config/LunaTV-config.json
-iqiyizyapi.com	api	hafrey1/LunaTV-config/LunaTV-config.json, xandy0209/tv-config/LunaTV-config.json
+huyazy.net	api	tw-lewis/tvbox-gen-configs/dist/tvbox.json
+ikunzyapi.com	api	AndreFamiglietti/LunaTV-config/LunaTV-config.json, Leingy/tvbox-config/tvbox.json, TreasureBoy99/LunaTV-config/LunaTV-config.json, hkuc/tvbox-config/tv/0/Dong-learn9_tvbox2.json, lixu33011/LunaTV-config/LunaTV-config.json, tel9980/LunaTV-config/LunaTV-config.json, tw-lewis/tvbox-gen-configs/dist/tvbox.json, zhw350442248/tvbox-source/tvbox-config-full.json
+ikunzyapi.com	playback	tel9980/LunaTV-config/LunaTV-config.json
+iqiyizyapi.com	api	AndreFamiglietti/LunaTV-config/LunaTV-config.json, TreasureBoy99/LunaTV-config/LunaTV-config.json, lixu33011/LunaTV-config/LunaTV-config.json, tel9980/LunaTV-config/LunaTV-config.json, tw-lewis/tvbox-gen-configs/dist/tvbox.json, zhw350442248/tvbox-source/tvbox-config-full.json
 itv666.cc	image	xycvip/tvbox-ysc-config/config/sources.json
-jiejie.uk	playback	Leingy/tvbox-config/tvbox.json, cyccdma-jim/cinema-config/config.json
+jiejie.uk	playback	Leingy/tvbox-config/tvbox.json
 jihulab.com	api	Leingy/tvbox-config/tvbox.json
-jinyingzy.com	api	lbr498462614/tvbox-config/tvbox-clean.json
-jkunzyapi.com	api	hafrey1/LunaTV-config/LunaTV-config.json, xandy0209/tv-config/LunaTV-config.json
-jszyapi.com	api	Leingy/tvbox-config/tvbox.json, hafrey1/LunaTV-config/LunaTV-config.json, joneylee1978-lab/my-tvbox-config/tvbox_test.json, lbr498462614/tvbox-config/tvbox-clean.json, xandy0209/tv-config/LunaTV-config.json
+jinyingzy.com	api	AndreFamiglietti/LunaTV-config/LunaTV-config.json, lbr498462614/tvbox-config/tvbox-clean.json, zhw350442248/tvbox-source/tvbox-config-full.json
+jipinvip1.com	api	tw-lewis/tvbox-gen-configs/dist/tvbox.json
+jkunzyapi.com	api	AndreFamiglietti/LunaTV-config/LunaTV-config.json, TreasureBoy99/LunaTV-config/LunaTV-config.json, lixu33011/LunaTV-config/LunaTV-config.json, tel9980/LunaTV-config/LunaTV-config.json, zhw350442248/tvbox-source/tvbox-config-full.json
+jszyapi.com	api	AndreFamiglietti/LunaTV-config/LunaTV-config.json, Leingy/tvbox-config/tvbox.json, TreasureBoy99/LunaTV-config/LunaTV-config.json, lbr498462614/tvbox-config/tvbox-clean.json, lixu33011/LunaTV-config/LunaTV-config.json, tel9980/LunaTV-config/LunaTV-config.json, tw-lewis/tvbox-gen-configs/dist/tvbox.json, zhw350442248/tvbox-source/tvbox-config-full.json
 jx.777jiexi.com	playback	Leingy/tvbox-config/tvbox.json
 jx.77flv.cc	playback	Leingy/tvbox-config/tvbox.json, lbr498462614/tvbox-config/tvbox-clean.json
-jx.aidouer.net	playback	Leingy/tvbox-config/tvbox.json, cyccdma-jim/cinema-config/config.json
+jx.aidouer.net	playback	Leingy/tvbox-config/tvbox.json
 jx.hls.one	playback	Leingy/tvbox-config/tvbox.json, lbr498462614/tvbox-config/tvbox-clean.json
-jx.m3u8.pw	playback	Leingy/tvbox-config/tvbox.json, cyccdma-jim/cinema-config/config.json, lbr498462614/tvbox-config/tvbox-clean.json
-jx.m3u8.tv	playback	Leingy/tvbox-config/tvbox.json, cyccdma-jim/cinema-config/config.json, lbr498462614/tvbox-config/tvbox-clean.json
+jx.m3u8.pw	playback	Leingy/tvbox-config/tvbox.json, lbr498462614/tvbox-config/tvbox-clean.json
+jx.m3u8.tv	playback	Leingy/tvbox-config/tvbox.json, lbr498462614/tvbox-config/tvbox-clean.json
 jx.nnxv.cn	playback	Leingy/tvbox-config/tvbox.json, lbr498462614/tvbox-config/tvbox-clean.json
 jx.wujinkk.com	playback	Leingy/tvbox-config/tvbox.json, lbr498462614/tvbox-config/tvbox-clean.json
-jx.xmflv.com	playback	Leingy/tvbox-config/tvbox.json, cyccdma-jim/cinema-config/config.json, hkuc/tvbox-config/tv/0/Dong-learn9_tvbox2.json, lbr498462614/tvbox-config/tvbox-clean.json
-jx.xyflv.cc	playback	Leingy/tvbox-config/tvbox.json, cyccdma-jim/cinema-config/config.json
+jx.xmflv.com	playback	Leingy/tvbox-config/tvbox.json, hkuc/tvbox-config/tv/0/Dong-learn9_tvbox2.json, lbr498462614/tvbox-config/tvbox-clean.json
+jx.xyflv.cc	playback	Leingy/tvbox-config/tvbox.json
 jx.xymp4.cc	playback	Leingy/tvbox-config/tvbox.json, lbr498462614/tvbox-config/tvbox-clean.json
-jx.yparse.com	playback	Leingy/tvbox-config/tvbox.json, cyccdma-jim/cinema-config/config.json, lbr498462614/tvbox-config/tvbox-clean.json
-jyzyapi.com	api	hafrey1/LunaTV-config/LunaTV-config.json, lbr498462614/tvbox-config/tvbox-clean.json, xandy0209/tv-config/LunaTV-config.json
-lbapi9.com	api	hafrey1/LunaTV-config/LunaTV-config.json, xandy0209/tv-config/LunaTV-config.json
+jx.yparse.com	playback	Leingy/tvbox-config/tvbox.json, lbr498462614/tvbox-config/tvbox-clean.json
+jyzyapi.com	api	TreasureBoy99/LunaTV-config/LunaTV-config.json, lbr498462614/tvbox-config/tvbox-clean.json, lixu33011/LunaTV-config/LunaTV-config.json, tel9980/LunaTV-config/LunaTV-config.json, tw-lewis/tvbox-gen-configs/dist/tvbox.json
+jyzyapi.com	playback	tel9980/LunaTV-config/LunaTV-config.json
+lbapi9.com	api	AndreFamiglietti/LunaTV-config/LunaTV-config.json, TreasureBoy99/LunaTV-config/LunaTV-config.json, lixu33011/LunaTV-config/LunaTV-config.json, tel9980/LunaTV-config/LunaTV-config.json, tw-lewis/tvbox-gen-configs/dist/tvbox.json, zhw350442248/tvbox-source/tvbox-config-full.json
+lbapiby.com	api	AndreFamiglietti/LunaTV-config/LunaTV-config.json, TreasureBoy99/LunaTV-config/LunaTV-config.json, lixu33011/LunaTV-config/LunaTV-config.json, zhw350442248/tvbox-source/tvbox-config-full.json
 live.fanmingming.com	image	hkuc/tvbox-config/tv/0/Dong-learn9_tvbox2.json
 lzizy1.com	api	Leingy/tvbox-config/tvbox.json, lbr498462614/tvbox-config/tvbox-clean.json
 m.789bh.com	playback	Leingy/tvbox-config/tvbox.json
 m.cfkj86.com	playback	hkuc/tvbox-config/tv/0/Dong-learn9_tvbox2.json
-m3u8.apiyhzy.com	api	hafrey1/LunaTV-config/LunaTV-config.json, xandy0209/tv-config/LunaTV-config.json
+m3u8.apiyhzy.com	api	AndreFamiglietti/LunaTV-config/LunaTV-config.json, TreasureBoy99/LunaTV-config/LunaTV-config.json, lixu33011/LunaTV-config/LunaTV-config.json, zhw350442248/tvbox-source/tvbox-config-full.json
+maoyanzy.com	api	tel9980/LunaTV-config/LunaTV-config.json
 mv.wogg.link	api	Leingy/tvbox-config/tvbox.json
-naixxzy.com	api	hafrey1/LunaTV-config/LunaTV-config.json, xandy0209/tv-config/LunaTV-config.json
-notabug.org	api	cyccdma-jim/cinema-config/config.json
+naixxzy.com	api	AndreFamiglietti/LunaTV-config/LunaTV-config.json, TreasureBoy99/LunaTV-config/LunaTV-config.json, lixu33011/LunaTV-config/LunaTV-config.json, tel9980/LunaTV-config/LunaTV-config.json, zhw350442248/tvbox-source/tvbox-config-full.json
 okjx.cc	playback	Leingy/tvbox-config/tvbox.json, lbr498462614/tvbox-config/tvbox-clean.json
-p2100.net	api	hafrey1/LunaTV-config/LunaTV-config.json, xandy0209/tv-config/LunaTV-config.json
-pan.qiaoji8.com	playback	Leingy/tvbox-config/tvbox.json, cyccdma-jim/cinema-config/config.json
+p2100.net	api	AndreFamiglietti/LunaTV-config/LunaTV-config.json, TreasureBoy99/LunaTV-config/LunaTV-config.json, lixu33011/LunaTV-config/LunaTV-config.json, zhw350442248/tvbox-source/tvbox-config-full.json
+pan.qiaoji8.com	playback	Leingy/tvbox-config/tvbox.json
 pan.quark.cn	api	Leingy/tvbox-config/tvbox.json
 pandown.pro	playback	Leingy/tvbox-config/tvbox.json, lbr498462614/tvbox-config/tvbox-clean.json
 pl.a6club.com	playback	Leingy/tvbox-config/tvbox.json, lbr498462614/tvbox-config/tvbox-clean.json
 play.dyttzyv.com	playback	manual:user-request
-pz.v88.qzz.io	api	hafrey1/LunaTV-config/LunaTV-config.json, xandy0209/tv-config/LunaTV-config.json
-sdzyapi.com	api	Leingy/tvbox-config/tvbox.json, lbr498462614/tvbox-config/tvbox-clean.json
-shayuapi.com	api	hafrey1/LunaTV-config/LunaTV-config.json, xandy0209/tv-config/LunaTV-config.json
-subocaiji.com	api	hafrey1/LunaTV-config/LunaTV-config.json, joneylee1978-lab/my-tvbox-config/tvbox_test.json, xandy0209/tv-config/LunaTV-config.json
-subocj.com	api	lbr498462614/tvbox-config/tvbox-clean.json
+pz.v88.qzz.io	api	TreasureBoy99/LunaTV-config/LunaTV-config.json, lixu33011/LunaTV-config/LunaTV-config.json, zhw350442248/tvbox-source/tvbox-config-full.json
+sdzyapi.com	api	Leingy/tvbox-config/tvbox.json, lbr498462614/tvbox-config/tvbox-clean.json, tel9980/LunaTV-config/LunaTV-config.json
+shayuapi.com	api	AndreFamiglietti/LunaTV-config/LunaTV-config.json, TreasureBoy99/LunaTV-config/LunaTV-config.json, lixu33011/LunaTV-config/LunaTV-config.json, tel9980/LunaTV-config/LunaTV-config.json, zhw350442248/tvbox-source/tvbox-config-full.json
+siwazyw.tv	api	AndreFamiglietti/LunaTV-config/LunaTV-config.json, TreasureBoy99/LunaTV-config/LunaTV-config.json, lixu33011/LunaTV-config/LunaTV-config.json, zhw350442248/tvbox-source/tvbox-config-full.json
+slapibf.com	api	tel9980/LunaTV-config/LunaTV-config.json, tw-lewis/tvbox-gen-configs/dist/tvbox.json
+subocaiji.com	api	AndreFamiglietti/LunaTV-config/LunaTV-config.json, TreasureBoy99/LunaTV-config/LunaTV-config.json, lixu33011/LunaTV-config/LunaTV-config.json, tel9980/LunaTV-config/LunaTV-config.json, tw-lewis/tvbox-gen-configs/dist/tvbox.json, zhw350442248/tvbox-source/tvbox-config-full.json
+subocj.com	api	lbr498462614/tvbox-config/tvbox-clean.json, tw-lewis/tvbox-gen-configs/dist/tvbox.json
 subozy.com	api	lbr498462614/tvbox-config/tvbox-clean.json
-suoniapi.com	api	Leingy/tvbox-config/tvbox.json, cyccdma-jim/cinema-config/config.json, hafrey1/LunaTV-config/LunaTV-config.json, joneylee1978-lab/my-tvbox-config/tvbox_test.json, joneylee1978-lab/my-tvbox-config/tvbox_windows_http_only.json, lbr498462614/tvbox-config/tvbox-clean.json, xandy0209/tv-config/LunaTV-config.json
+suoniapi.com	api	AndreFamiglietti/LunaTV-config/LunaTV-config.json, Leingy/tvbox-config/tvbox.json, TreasureBoy99/LunaTV-config/LunaTV-config.json, lbr498462614/tvbox-config/tvbox-clean.json, lixu33011/LunaTV-config/LunaTV-config.json, tel9980/LunaTV-config/LunaTV-config.json, zhw350442248/tvbox-source/tvbox-config-full.json
 szyyds.cn	api	Leingy/tvbox-config/tvbox.json
-taopianapi.com	api	Leingy/tvbox-config/tvbox.json, lbr498462614/tvbox-config/tvbox-clean.json
-thzy1.me	api	hafrey1/LunaTV-config/LunaTV-config.json, xandy0209/tv-config/LunaTV-config.json
-tyyszy.com	api	Leingy/tvbox-config/tvbox.json, lbr498462614/tvbox-config/tvbox-clean.json
+taopianapi.com	api	Leingy/tvbox-config/tvbox.json, lbr498462614/tvbox-config/tvbox-clean.json, tel9980/LunaTV-config/LunaTV-config.json
+thzy1.me	api	AndreFamiglietti/LunaTV-config/LunaTV-config.json, TreasureBoy99/LunaTV-config/LunaTV-config.json, lixu33011/LunaTV-config/LunaTV-config.json, tel9980/LunaTV-config/LunaTV-config.json, tw-lewis/tvbox-gen-configs/dist/tvbox.json, zhw350442248/tvbox-source/tvbox-config-full.json
+tyyszy.com	api	AndreFamiglietti/LunaTV-config/LunaTV-config.json, Leingy/tvbox-config/tvbox.json, lbr498462614/tvbox-config/tvbox-clean.json, tel9980/LunaTV-config/LunaTV-config.json, zhw350442248/tvbox-source/tvbox-config-full.json
 up.mediy.cn	image	Leingy/tvbox-config/tvbox.json
 video.adminqt.cn	api	Leingy/tvbox-config/tvbox.json
 vip.lianfaka.com	playback	Leingy/tvbox-config/tvbox.json
 w.junce.dpdns.org	image	Leingy/tvbox-config/tvbox.json, xycvip/tvbox-ysc-config/config/sources.json
 web.zzdj.cc	api	Leingy/tvbox-config/tvbox.json
+wolongzyw.com	api	AndreFamiglietti/LunaTV-config/LunaTV-config.json, TreasureBoy99/LunaTV-config/LunaTV-config.json, lixu33011/LunaTV-config/LunaTV-config.json, zhw350442248/tvbox-source/tvbox-config-full.json
 www.8090g.cn	playback	Leingy/tvbox-config/tvbox.json
 www.ckplayer.vip	playback	Leingy/tvbox-config/tvbox.json, lbr498462614/tvbox-config/tvbox-clean.json
+www.ckzy1.com	api	tel9980/LunaTV-config/LunaTV-config.json
 www.feisuzyapi.com	api	Leingy/tvbox-config/tvbox.json
-www.heiliaozyapi.com	api	hafrey1/LunaTV-config/LunaTV-config.json, xandy0209/tv-config/LunaTV-config.json
+www.gdlsp.com	api	tel9980/LunaTV-config/LunaTV-config.json
+www.heiliaozyapi.com	api	AndreFamiglietti/LunaTV-config/LunaTV-config.json, TreasureBoy99/LunaTV-config/LunaTV-config.json, lixu33011/LunaTV-config/LunaTV-config.json, tel9980/LunaTV-config/LunaTV-config.json, zhw350442248/tvbox-source/tvbox-config-full.json
 www.hktvyun.com	api	Leingy/tvbox-config/tvbox.json
-www.hongniuzy2.com	api	Leingy/tvbox-config/tvbox.json, hafrey1/LunaTV-config/LunaTV-config.json, lbr498462614/tvbox-config/tvbox-clean.json, xandy0209/tv-config/LunaTV-config.json
-www.huyaapi.com	api	Leingy/tvbox-config/tvbox.json, hafrey1/LunaTV-config/LunaTV-config.json, lbr498462614/tvbox-config/tvbox-clean.json, xandy0209/tv-config/LunaTV-config.json
-www.jingpinx.com	api	hafrey1/LunaTV-config/LunaTV-config.json, xandy0209/tv-config/LunaTV-config.json
+www.hongniuzy2.com	api	AndreFamiglietti/LunaTV-config/LunaTV-config.json, Leingy/tvbox-config/tvbox.json, TreasureBoy99/LunaTV-config/LunaTV-config.json, lbr498462614/tvbox-config/tvbox-clean.json, lixu33011/LunaTV-config/LunaTV-config.json, tel9980/LunaTV-config/LunaTV-config.json, tw-lewis/tvbox-gen-configs/dist/tvbox.json, zhw350442248/tvbox-source/tvbox-config-full.json
+www.huyaapi.com	api	AndreFamiglietti/LunaTV-config/LunaTV-config.json, Leingy/tvbox-config/tvbox.json, TreasureBoy99/LunaTV-config/LunaTV-config.json, lbr498462614/tvbox-config/tvbox-clean.json, lixu33011/LunaTV-config/LunaTV-config.json, tel9980/LunaTV-config/LunaTV-config.json, tw-lewis/tvbox-gen-configs/dist/tvbox.json, zhw350442248/tvbox-source/tvbox-config-full.json
+www.iqiyizyapi.com	api	tel9980/LunaTV-config/LunaTV-config.json
+www.jingpinx.com	api	AndreFamiglietti/LunaTV-config/LunaTV-config.json, TreasureBoy99/LunaTV-config/LunaTV-config.json, lixu33011/LunaTV-config/LunaTV-config.json, tel9980/LunaTV-config/LunaTV-config.json, zhw350442248/tvbox-source/tvbox-config-full.json
 www.kuqimv.com	playback	Leingy/tvbox-config/tvbox.json
-www.kxgav.com	api	hafrey1/LunaTV-config/LunaTV-config.json, xandy0209/tv-config/LunaTV-config.json
-www.mdzyapi.com	api	hafrey1/LunaTV-config/LunaTV-config.json, joneylee1978-lab/my-tvbox-config/tvbox_test.json, joneylee1978-lab/my-tvbox-config/tvbox_windows_http_only.json, lbr498462614/tvbox-config/tvbox-clean.json, xandy0209/tv-config/LunaTV-config.json
-www.msnii.com	api	hafrey1/LunaTV-config/LunaTV-config.json, xandy0209/tv-config/LunaTV-config.json
+www.kxgav.com	api	AndreFamiglietti/LunaTV-config/LunaTV-config.json, TreasureBoy99/LunaTV-config/LunaTV-config.json, lixu33011/LunaTV-config/LunaTV-config.json, tel9980/LunaTV-config/LunaTV-config.json, zhw350442248/tvbox-source/tvbox-config-full.json
+www.mdzyapi.com	api	AndreFamiglietti/LunaTV-config/LunaTV-config.json, TreasureBoy99/LunaTV-config/LunaTV-config.json, lbr498462614/tvbox-config/tvbox-clean.json, lixu33011/LunaTV-config/LunaTV-config.json, tel9980/LunaTV-config/LunaTV-config.json, tw-lewis/tvbox-gen-configs/dist/tvbox.json, zhw350442248/tvbox-source/tvbox-config-full.json
+www.msnii.com	api	AndreFamiglietti/LunaTV-config/LunaTV-config.json, TreasureBoy99/LunaTV-config/LunaTV-config.json, lixu33011/LunaTV-config/LunaTV-config.json, tel9980/LunaTV-config/LunaTV-config.json, zhw350442248/tvbox-source/tvbox-config-full.json
 www.pangujiexi.com	playback	Leingy/tvbox-config/tvbox.json
-www.pgxdy.com	api	hafrey1/LunaTV-config/LunaTV-config.json, xandy0209/tv-config/LunaTV-config.json
-www.playm3u8.cn	playback	Leingy/tvbox-config/tvbox.json, cyccdma-jim/cinema-config/config.json, lbr498462614/tvbox-config/tvbox-clean.json
+www.pgxdy.com	api	AndreFamiglietti/LunaTV-config/LunaTV-config.json, TreasureBoy99/LunaTV-config/LunaTV-config.json, lixu33011/LunaTV-config/LunaTV-config.json, tel9980/LunaTV-config/LunaTV-config.json, zhw350442248/tvbox-source/tvbox-config-full.json
+www.playm3u8.cn	playback	Leingy/tvbox-config/tvbox.json, lbr498462614/tvbox-config/tvbox-clean.json
 www.pouyun.com	playback	Leingy/tvbox-config/tvbox.json
-www.xyflv.cc	playback	Leingy/tvbox-config/tvbox.json, cyccdma-jim/cinema-config/config.json, lbr498462614/tvbox-config/tvbox-clean.json
+www.suboziyuan.net	api	tw-lewis/tvbox-gen-configs/dist/tvbox.json
+www.xiangjiaozyw.com	api	AndreFamiglietti/LunaTV-config/LunaTV-config.json, TreasureBoy99/LunaTV-config/LunaTV-config.json, lixu33011/LunaTV-config/LunaTV-config.json, zhw350442248/tvbox-source/tvbox-config-full.json
+www.xrbsp.com	api	tel9980/LunaTV-config/LunaTV-config.json
+www.xxibaozyw.com	api	AndreFamiglietti/LunaTV-config/LunaTV-config.json, TreasureBoy99/LunaTV-config/LunaTV-config.json, lixu33011/LunaTV-config/LunaTV-config.json, zhw350442248/tvbox-source/tvbox-config-full.json
+www.xyflv.cc	playback	Leingy/tvbox-config/tvbox.json, lbr498462614/tvbox-config/tvbox-clean.json
 www.yemu.xyz	playback	Leingy/tvbox-config/tvbox.json, lbr498462614/tvbox-config/tvbox-clean.json
-wwzy.tv	api	hafrey1/LunaTV-config/LunaTV-config.json, xandy0209/tv-config/LunaTV-config.json
+www.yyzywcj.com	api	AndreFamiglietti/LunaTV-config/LunaTV-config.json, zhw350442248/tvbox-source/tvbox-config-full.json
+wwzy.tv	api	AndreFamiglietti/LunaTV-config/LunaTV-config.json, TreasureBoy99/LunaTV-config/LunaTV-config.json, lixu33011/LunaTV-config/LunaTV-config.json, zhw350442248/tvbox-source/tvbox-config-full.json
 xhww.fun	playback	hkuc/tvbox-config/tv/0/Dong-learn9_tvbox2.json
 xhztv.top	api	Leingy/tvbox-config/tvbox.json
 xiguazy.tv	api	lbr498462614/tvbox-config/tvbox-clean.json
-xingba222.com	api	hafrey1/LunaTV-config/LunaTV-config.json, xandy0209/tv-config/LunaTV-config.json
+xingba222.com	api	TreasureBoy99/LunaTV-config/LunaTV-config.json, lixu33011/LunaTV-config/LunaTV-config.json, tel9980/LunaTV-config/LunaTV-config.json
 xiutan.shiyifacai.com	playback	Leingy/tvbox-config/tvbox.json, hkuc/tvbox-config/tv/0/Dong-learn9_tvbox2.json
 xiuxiu-pro.meitudata.com	image	Leingy/tvbox-config/tvbox.json
 xn--ihqu10cn4c.xn--z7x900a.live	playback	Leingy/tvbox-config/tvbox.json
-xsd.sdzyapi.com	api	hafrey1/LunaTV-config/LunaTV-config.json, xandy0209/tv-config/LunaTV-config.json
+xsd.sdzyapi.com	api	AndreFamiglietti/LunaTV-config/LunaTV-config.json, TreasureBoy99/LunaTV-config/LunaTV-config.json, lixu33011/LunaTV-config/LunaTV-config.json, tel9980/LunaTV-config/LunaTV-config.json, zhw350442248/tvbox-source/tvbox-config-full.json
 yemu.xyz	playback	Leingy/tvbox-config/tvbox.json, lbr498462614/tvbox-config/tvbox-clean.json
+yhzy.cc	api	tel9980/LunaTV-config/LunaTV-config.json
 ylu.cc	playback	Leingy/tvbox-config/tvbox.json, lbr498462614/tvbox-config/tvbox-clean.json
+yonghu.ffzyapi8.com	playback	tel9980/LunaTV-config/LunaTV-config.json
 yparse.ik9.cc	playback	Leingy/tvbox-config/tvbox.json, lbr498462614/tvbox-config/tvbox-clean.json
 ys.cxkjg.cn	api	lbr498462614/tvbox-config/tvbox-clean.json
-zuidazy.me	api	hafrey1/LunaTV-config/LunaTV-config.json, xandy0209/tv-config/LunaTV-config.json
+zuidazy.me	api	AndreFamiglietti/LunaTV-config/LunaTV-config.json, TreasureBoy99/LunaTV-config/LunaTV-config.json, lixu33011/LunaTV-config/LunaTV-config.json, tel9980/LunaTV-config/LunaTV-config.json, tw-lewis/tvbox-gen-configs/dist/tvbox.json, zhw350442248/tvbox-source/tvbox-config-full.json
 zy.qiaoji8.com	playback	Leingy/tvbox-config/tvbox.json, lbr498462614/tvbox-config/tvbox-clean.json
