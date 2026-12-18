@@ -1,340 +1,190 @@
-0b73ace69ebb45eaa249bb87837cb958.mediatailor.us-west-2.amazonaws.com	playback	royzhu36/TVBoxConfig/tvbox.json
 11.112114.xyz	image	lbr498462614/tvbox-config/tvbox-clean.json
-155api.com	api	qianqikun/LunaTV-config/LunaTV-config.json, zhw350442248/tvbox-source/tvbox-config-full.json
-1593604785.rsc.cdn77.org	playback	royzhu36/TVBoxConfig/tvbox.json
-1853185335.rsc.cdn77.org	playback	royzhu36/TVBoxConfig/tvbox.json
-1a3566cb46914c5499fbc86fbc4ac87e.mediatailor.us-west-2.amazonaws.com	playback	royzhu36/TVBoxConfig/tvbox.json
-1hskrdto.rocketcdn.com	playback	royzhu36/TVBoxConfig/tvbox.json
-30a-tv.com	playback	royzhu36/TVBoxConfig/tvbox.json
-360zy.com	api	hkuc/tvbox-config/tv/0/Dong-learn9_tvbox2.json, lbr498462614/tvbox-config/tvbox-clean.json, qianqikun/LunaTV-config/LunaTV-config.json, zhw350442248/tvbox-source/tvbox-config-full.json
-360zyzz.com	api	joneylee1978-lab/my-tvbox-config/tvbox_test.json, royzhu36/TVBoxConfig/tvbox.json
-37b4c228.wurl.com	playback	royzhu36/TVBoxConfig/tvbox.json
-3ea22335.wurl.com	playback	royzhu36/TVBoxConfig/tvbox.json
-4397879b.wurl.com	playback	royzhu36/TVBoxConfig/tvbox.json
-46cfeb23c7f74853bba7a256655a3119.mediatailor.us-west-2.amazonaws.com	playback	royzhu36/TVBoxConfig/tvbox.json
-53be5ef2d13aa.streamlock.net	playback	royzhu36/TVBoxConfig/tvbox.json
-5c7b683162943.streamlock.net	playback	royzhu36/TVBoxConfig/tvbox.json
-5ca3e84a76d30.streamlock.net	playback	royzhu36/TVBoxConfig/tvbox.json
-5d95f7d7.wurl.com	playback	royzhu36/TVBoxConfig/tvbox.json
+123.666291.xyz	api	520pt/qist-lunatv-config/LunaTV-config-all.json
+155api.com	api	qianqikun/LunaTV-config/LunaTV-config.json
+1848463092.cdn.123clouddisk.com	api	520pt/qist-lunatv-config/LunaTV-config-all.json
+1851089669.cdn.123clouddisk.com	api	520pt/qist-lunatv-config/LunaTV-config-all.json
+323433ssdfd.top	api	520pt/qist-lunatv-config/LunaTV-config-all.json
+360zy.com	api	520pt/qist-lunatv-config/LunaTV-config-all.json, 520pt/qist-lunatv-config/LunaTV-config.json, hkuc/tvbox-config/tv/0/Dong-learn9_tvbox2.json, lbr498462614/tvbox-config/tvbox-clean.json, qianqikun/LunaTV-config/LunaTV-config.json
+360zyzz.com	api	joneylee1978-lab/my-tvbox-config/tvbox_test.json
+4kzn.com	api	520pt/qist-lunatv-config/LunaTV-config-all.json
 6.789bh.com	playback	Leingy/tvbox-config/tvbox.json
-636ffd31f0e12.streamlock.net	playback	royzhu36/TVBoxConfig/tvbox.json
-6c849fb3.wurl.com	playback	royzhu36/TVBoxConfig/tvbox.json
-6f972d29.wurl.com	playback	royzhu36/TVBoxConfig/tvbox.json
-886bd3fbc782459f8de7555d32d7e9ce.mediatailor.us-west-2.amazonaws.com	playback	royzhu36/TVBoxConfig/tvbox.json
-91jpzyw.com	api	zhw350442248/tvbox-source/tvbox-config-full.json
-91md.me	api	qianqikun/LunaTV-config/LunaTV-config.json, zhw350442248/tvbox-source/tvbox-config-full.json
-a-cdn.klowdtv.com	playback	royzhu36/TVBoxConfig/tvbox.json
-af7a8b4e.wurl.com	playback	royzhu36/TVBoxConfig/tvbox.json
-africa24.vedge.infomaniak.com	playback	royzhu36/TVBoxConfig/tvbox.json
-ali-m-l.cztv.com	playback	royzhu36/TVBoxConfig/tvbox.json
-ali.hlspull.yximgs.com	playback	royzhu36/TVBoxConfig/tvbox.json
+91md.me	api	qianqikun/LunaTV-config/LunaTV-config.json
 alist.xn--z7x900a.live	api	Leingy/tvbox-config/tvbox.json
-alpha.tv.online.tm	playback	royzhu36/TVBoxConfig/tvbox.json
-amg00378-amg00378c4-freelivesports-emea-5637.playouts.now.amagi.tv	playback	royzhu36/TVBoxConfig/tvbox.json
-amg00378-mavtv-amg00378c2-rakuten-us-1048.playouts.now.amagi.tv	playback	royzhu36/TVBoxConfig/tvbox.json
-amg00378-mavtv-amg00378c2-samsung-au-1790.playouts.now.amagi.tv	playback	royzhu36/TVBoxConfig/tvbox.json
-amg00477-samsungelectron-worldpokertour-samsunguk-81igb.amagi.tv	playback	royzhu36/TVBoxConfig/tvbox.json
-amg00861-amg00861c6-stirr-us-8229.playouts.now.amagi.tv	playback	royzhu36/TVBoxConfig/tvbox.json
-amg01074-fueltv-amg01074c1-firetv-us-3150.playouts.now.amagi.tv	playback	royzhu36/TVBoxConfig/tvbox.json
-amg01074-fueltv-fueltvau-samsungau-g09kq.amagi.tv	playback	royzhu36/TVBoxConfig/tvbox.json
-amg01074-fueltv-fueltvemeaen-rakuten-b6j62.amagi.tv	playback	royzhu36/TVBoxConfig/tvbox.json
-amg02278-amg02278c1-flosports-worldwide-7592.playouts.now.amagi.tv	playback	royzhu36/TVBoxConfig/tvbox.json
-amg02278-amg02278c2-flosports-worldwide-9916.playouts.now.amagi.tv	playback	royzhu36/TVBoxConfig/tvbox.json
-amg12058-c15studio-amg12058c1-lg-us-5787.playouts.now.amagi.tv	playback	royzhu36/TVBoxConfig/tvbox.json
-amg26268-amg26268c14-freelivesports-emea-10267.playouts.now.amagi.tv	playback	royzhu36/TVBoxConfig/tvbox.json
-aosikazy.com	api	qianqikun/LunaTV-config/LunaTV-config.json, zhw350442248/tvbox-source/tvbox-config-full.json
-api.apibdzy.com	api	Leingy/tvbox-config/tvbox.json, joneylee1978-lab/my-tvbox-config/tvbox_test.json, joneylee1978-lab/my-tvbox-config/tvbox_windows_http_only.json, lbr498462614/tvbox-config/tvbox-clean.json
-api.bwzyz.com	api	qianqikun/LunaTV-config/LunaTV-config.json, zhw350442248/tvbox-source/tvbox-config-full.json
-api.ddapi.cc	api	lbr498462614/tvbox-config/tvbox-clean.json, qianqikun/LunaTV-config/LunaTV-config.json, zhw350442248/tvbox-source/tvbox-config-full.json
-api.douapi.cc	api	qianqikun/LunaTV-config/LunaTV-config.json, zhw350442248/tvbox-source/tvbox-config-full.json
-api.ffzyapi.com	api	qianqikun/LunaTV-config/LunaTV-config.json, zhw350442248/tvbox-source/tvbox-config-full.json
-api.guangsuapi.com	api	Leingy/tvbox-config/tvbox.json, lbr498462614/tvbox-config/tvbox-clean.json, qianqikun/LunaTV-config/LunaTV-config.json, zhw350442248/tvbox-source/tvbox-config-full.json
+allinadmin.oss-cn-hangzhou.aliyuncs.com	api	520pt/qist-lunatv-config/LunaTV-config-all.json
+aosikazy.com	api	qianqikun/LunaTV-config/LunaTV-config.json
+api.apibdzy.com	api	520pt/qist-lunatv-config/LunaTV-config-all.json, 520pt/qist-lunatv-config/LunaTV-config.json, Leingy/tvbox-config/tvbox.json, cyccdma-jim/cinema-config/config.json, joneylee1978-lab/my-tvbox-config/tvbox_test.json, joneylee1978-lab/my-tvbox-config/tvbox_windows_http_only.json, lbr498462614/tvbox-config/tvbox-clean.json
+api.bwzyz.com	api	qianqikun/LunaTV-config/LunaTV-config.json
+api.ddapi.cc	api	lbr498462614/tvbox-config/tvbox-clean.json, qianqikun/LunaTV-config/LunaTV-config.json
+api.douapi.cc	api	qianqikun/LunaTV-config/LunaTV-config.json
+api.ffzyapi.com	api	cyccdma-jim/cinema-config/config.json, qianqikun/LunaTV-config/LunaTV-config.json
+api.guangsuapi.com	api	Leingy/tvbox-config/tvbox.json, lbr498462614/tvbox-config/tvbox-clean.json, qianqikun/LunaTV-config/LunaTV-config.json
 api.heiapi.cc	api	lbr498462614/tvbox-config/tvbox-clean.json
-api.maoyanapi.top	api	lbr498462614/tvbox-config/tvbox-clean.json, qianqikun/LunaTV-config/LunaTV-config.json, zhw350442248/tvbox-source/tvbox-config-full.json
-api.sexnguon.com	api	qianqikun/LunaTV-config/LunaTV-config.json, zhw350442248/tvbox-source/tvbox-config-full.json
-api.souavzy.vip	api	qianqikun/LunaTV-config/LunaTV-config.json, zhw350442248/tvbox-source/tvbox-config-full.json
+api.juliang.live	api	520pt/qist-lunatv-config/LunaTV-config-all.json, 520pt/qist-lunatv-config/LunaTV-config.json
+api.maoyanapi.top	api	lbr498462614/tvbox-config/tvbox-clean.json, qianqikun/LunaTV-config/LunaTV-config.json
+api.sexnguon.com	api	qianqikun/LunaTV-config/LunaTV-config.json
+api.souavzy.vip	api	qianqikun/LunaTV-config/LunaTV-config.json
 api.tyun77.cn	playback	Leingy/tvbox-config/tvbox.json, jovian-zhibai/tvbox-sync-config/output/tvbox443.json, lbr498462614/tvbox-config/tvbox-clean.json
-api.ukuapi88.com	api	zhw350442248/tvbox-source/tvbox-config-full.json
+api.ukuapi.com	api	520pt/qist-lunatv-config/LunaTV-config-all.json, 520pt/qist-lunatv-config/LunaTV-config.json
 api.wpsseo.cn	playback	Leingy/tvbox-config/tvbox.json, lbr498462614/tvbox-config/tvbox-clean.json
-api.wujinapi.com	api	lbr498462614/tvbox-config/tvbox-clean.json, qianqikun/LunaTV-config/LunaTV-config.json, zhw350442248/tvbox-source/tvbox-config-full.json
-api.wujinapi.me	api	qianqikun/LunaTV-config/LunaTV-config.json, zhw350442248/tvbox-source/tvbox-config-full.json
+api.wujinapi.com	api	520pt/qist-lunatv-config/LunaTV-config-all.json, 520pt/qist-lunatv-config/LunaTV-config.json, lbr498462614/tvbox-config/tvbox-clean.json, qianqikun/LunaTV-config/LunaTV-config.json
+api.wujinapi.me	api	qianqikun/LunaTV-config/LunaTV-config.json
 api.wujinapi.net	api	joneylee1978-lab/my-tvbox-config/tvbox_test.json, joneylee1978-lab/my-tvbox-config/tvbox_windows_http_only.json, lbr498462614/tvbox-config/tvbox-clean.json
-api.wwzy.tv	api	qianqikun/LunaTV-config/LunaTV-config.json, zhw350442248/tvbox-source/tvbox-config-full.json
-api.xiaojizy.live	api	qianqikun/LunaTV-config/LunaTV-config.json, zhw350442248/tvbox-source/tvbox-config-full.json
-api.xinlangapi.com	api	Leingy/tvbox-config/tvbox.json, lbr498462614/tvbox-config/tvbox-clean.json, qianqikun/LunaTV-config/LunaTV-config.json, zhw350442248/tvbox-source/tvbox-config-full.json
+api.wwzy.tv	api	qianqikun/LunaTV-config/LunaTV-config.json
+api.xiaojizy.live	api	qianqikun/LunaTV-config/LunaTV-config.json
+api.xinlangapi.com	api	Leingy/tvbox-config/tvbox.json, lbr498462614/tvbox-config/tvbox-clean.json, qianqikun/LunaTV-config/LunaTV-config.json
 api.yyzy-tv.vip	api	lbr498462614/tvbox-config/tvbox-clean.json
-api.yzzy-api.com	api	qianqikun/LunaTV-config/LunaTV-config.json, zhw350442248/tvbox-source/tvbox-config-full.json
-api.zuidapi.com	api	joneylee1978-lab/my-tvbox-config/tvbox_test.json, joneylee1978-lab/my-tvbox-config/tvbox_windows_http_only.json, qianqikun/LunaTV-config/LunaTV-config.json, zhw350442248/tvbox-source/tvbox-config-full.json
-apidanaizi.com	api	qianqikun/LunaTV-config/LunaTV-config.json, zhw350442248/tvbox-source/tvbox-config-full.json
-apilj.com	api	qianqikun/LunaTV-config/LunaTV-config.json, zhw350442248/tvbox-source/tvbox-config-full.json
-apilsbzy1.com	api	qianqikun/LunaTV-config/LunaTV-config.json, zhw350442248/tvbox-source/tvbox-config-full.json
-apiyutu.com	api	qianqikun/LunaTV-config/LunaTV-config.json, zhw350442248/tvbox-source/tvbox-config-full.json
+api.yzzy-api.com	api	qianqikun/LunaTV-config/LunaTV-config.json
+api.zuidapi.com	api	520pt/qist-lunatv-config/LunaTV-config-all.json, 520pt/qist-lunatv-config/LunaTV-config.json, joneylee1978-lab/my-tvbox-config/tvbox_test.json, joneylee1978-lab/my-tvbox-config/tvbox_windows_http_only.json, qianqikun/LunaTV-config/LunaTV-config.json
+apidanaizi.com	api	qianqikun/LunaTV-config/LunaTV-config.json
+apilj.com	api	qianqikun/LunaTV-config/LunaTV-config.json
+apilsbzy1.com	api	qianqikun/LunaTV-config/LunaTV-config.json
+apiyutu.com	api	qianqikun/LunaTV-config/LunaTV-config.json
 app.bfzyapi.com	api	Leingy/tvbox-config/tvbox.json
-ares.mnet.mk	playback	royzhu36/TVBoxConfig/tvbox.json
-autopilot.catcast.tv	playback	royzhu36/TVBoxConfig/tvbox.json
-barinaslive1.boldmss.com	playback	royzhu36/TVBoxConfig/tvbox.json
+appp.dsx.ac	api	520pt/qist-lunatv-config/LunaTV-config-all.json
 bd.jx.cn	playback	Leingy/tvbox-config/tvbox.json, lbr498462614/tvbox-config/tvbox-clean.json
-bein-xtra-bein.amagi.tv	playback	royzhu36/TVBoxConfig/tvbox.json
-beiyong.slapibf.com	api	qianqikun/LunaTV-config/LunaTV-config.json, zhw350442248/tvbox-source/tvbox-config-full.json
-bfzyapi.com	api	Leingy/tvbox-config/tvbox.json, jovian-zhibai/tvbox-sync-config/output/tvbox443.json, lbr498462614/tvbox-config/tvbox-clean.json, qianqikun/LunaTV-config/LunaTV-config.json, zhw350442248/tvbox-source/tvbox-config-full.json
-bl.webcaster.pro	playback	royzhu36/TVBoxConfig/tvbox.json
-bp-resource-dfl.bestv.cn	playback	royzhu36/TVBoxConfig/tvbox.json
-caiji.dyttzyapi.com	api	Leingy/tvbox-config/tvbox.json, lbr498462614/tvbox-config/tvbox-clean.json, qianqikun/LunaTV-config/LunaTV-config.json, zhw350442248/tvbox-source/tvbox-config-full.json
-caiji.kuaichezy.org	api	qianqikun/LunaTV-config/LunaTV-config.json, zhw350442248/tvbox-source/tvbox-config-full.json
-caiji.maotaizy.cc	api	lbr498462614/tvbox-config/tvbox-clean.json, qianqikun/LunaTV-config/LunaTV-config.json, zhw350442248/tvbox-source/tvbox-config-full.json
-caiji.moduapi.cc	api	qianqikun/LunaTV-config/LunaTV-config.json, royzhu36/TVBoxConfig/tvbox.json, zhw350442248/tvbox-source/tvbox-config-full.json
-caiji.semaozy.net	api	qianqikun/LunaTV-config/LunaTV-config.json, zhw350442248/tvbox-source/tvbox-config-full.json
-cdn-5.nxplay.com.br	playback	royzhu36/TVBoxConfig/tvbox.json
-cdn-ue1-prod.tsv2.amagi.tv	playback	royzhu36/TVBoxConfig/tvbox.json
-cdn.bestream.io	playback	royzhu36/TVBoxConfig/tvbox.json
+beiyong.slapibf.com	api	qianqikun/LunaTV-config/LunaTV-config.json
+bfzyapi.com	api	520pt/qist-lunatv-config/LunaTV-config-all.json, 520pt/qist-lunatv-config/LunaTV-config.json, Leingy/tvbox-config/tvbox.json, cyccdma-jim/cinema-config/config.json, jovian-zhibai/tvbox-sync-config/output/tvbox443.json, lbr498462614/tvbox-config/tvbox-clean.json, qianqikun/LunaTV-config/LunaTV-config.json
+caiji.dyttzyapi.com	api	520pt/qist-lunatv-config/LunaTV-config-all.json, 520pt/qist-lunatv-config/LunaTV-config.json, Leingy/tvbox-config/tvbox.json, lbr498462614/tvbox-config/tvbox-clean.json, qianqikun/LunaTV-config/LunaTV-config.json
+caiji.kuaichezy.org	api	qianqikun/LunaTV-config/LunaTV-config.json
+caiji.maotaizy.cc	api	lbr498462614/tvbox-config/tvbox-clean.json, qianqikun/LunaTV-config/LunaTV-config.json
+caiji.moduapi.cc	api	520pt/qist-lunatv-config/LunaTV-config-all.json, 520pt/qist-lunatv-config/LunaTV-config.json, qianqikun/LunaTV-config/LunaTV-config.json
+caiji.semaozy.net	api	qianqikun/LunaTV-config/LunaTV-config.json
 cdn.jsdmirror.com	api	Leingy/tvbox-config/tvbox.json
-cdn.pishow.tv	playback	royzhu36/TVBoxConfig/tvbox.json
-cdn.rabta.stream	playback	royzhu36/TVBoxConfig/tvbox.json
-cdn.tvmatic.net	playback	royzhu36/TVBoxConfig/tvbox.json
-cdn09022024.gitlink.org.cn	api	xycvip/tvbox-ysc-config/config/sources.json
-cdn2.163189.xyz	playback	royzhu36/TVBoxConfig/tvbox.json
-cdn3.wowza.com	playback	royzhu36/TVBoxConfig/tvbox.json
-cffda8ff.wurl.com	playback	royzhu36/TVBoxConfig/tvbox.json
-channels.trace.plus	playback	royzhu36/TVBoxConfig/tvbox.json
-ciner.daioncdn.net	playback	royzhu36/TVBoxConfig/tvbox.json
 cj.ffzyapi.com	api	qianqikun/LunaTV-config/LunaTV-config.json
-cj.lzcaiji.com	api	qianqikun/LunaTV-config/LunaTV-config.json, zhw350442248/tvbox-source/tvbox-config-full.json
-cj.lziapi.com	api	Leingy/tvbox-config/tvbox.json, jovian-zhibai/tvbox-sync-config/output/tvbox443.json, lbr498462614/tvbox-config/tvbox-clean.json, qianqikun/LunaTV-config/LunaTV-config.json, zhw350442248/tvbox-source/tvbox-config-full.json
-cj.rycjapi.com	api	zhw350442248/tvbox-source/tvbox-config-full.json
-cj.yayazy.net	api	zhw350442248/tvbox-source/tvbox-config-full.json
-ckzy.me	api	qianqikun/LunaTV-config/LunaTV-config.json, zhw350442248/tvbox-source/tvbox-config-full.json
-cm61-10-2-143.hkcable.com.hk	playback	royzhu36/TVBoxConfig/tvbox.json
-collect.wolongzyw.com	api	qianqikun/LunaTV-config/LunaTV-config.json, zhw350442248/tvbox-source/tvbox-config-full.json
-customer-ujex1meek7koqd9x.cloudflarestream.com	playback	royzhu36/TVBoxConfig/tvbox.json
+cj.lzcaiji.com	api	qianqikun/LunaTV-config/LunaTV-config.json
+cj.lziapi.com	api	520pt/qist-lunatv-config/LunaTV-config-all.json, 520pt/qist-lunatv-config/LunaTV-config.json, Leingy/tvbox-config/tvbox.json, cyccdma-jim/cinema-config/config.json, jovian-zhibai/tvbox-sync-config/output/tvbox443.json, lbr498462614/tvbox-config/tvbox-clean.json, qianqikun/LunaTV-config/LunaTV-config.json
+ckzy.me	api	qianqikun/LunaTV-config/LunaTV-config.json
+collect.wolongzyw.com	api	qianqikun/LunaTV-config/LunaTV-config.json
 d.kstore.space	api	Leingy/tvbox-config/tvbox.json
-d03ae6b5c6724c24867e97a3dc04934a.mediatailor.us-west-2.amazonaws.com	playback	royzhu36/TVBoxConfig/tvbox.json
-d11k1mnrgfposz.cloudfront.net	playback	royzhu36/TVBoxConfig/tvbox.json
-d12a2vxqkkh1bo.cloudfront.net	playback	royzhu36/TVBoxConfig/tvbox.json
-d1a8aq6t30gkqj.cloudfront.net	playback	royzhu36/TVBoxConfig/tvbox.json
-d1t5afz6qed3xk.cloudfront.net	playback	royzhu36/TVBoxConfig/tvbox.json
-d25tgymtnqzu8s.cloudfront.net	playback	royzhu36/TVBoxConfig/tvbox.json
-d265y4sk8257lt.cloudfront.net	playback	royzhu36/TVBoxConfig/tvbox.json
-d2e00kr7m9coe4.cloudfront.net	playback	royzhu36/TVBoxConfig/tvbox.json
-d2hrvno5bw6tg2.cloudfront.net	playback	royzhu36/TVBoxConfig/tvbox.json
-d2w9q46ikgrcwx.cloudfront.net	playback	royzhu36/TVBoxConfig/tvbox.json
-d36r8jifhgsk5j.cloudfront.net	playback	royzhu36/TVBoxConfig/tvbox.json
-d39g1vxj2ef6in.cloudfront.net	playback	royzhu36/TVBoxConfig/tvbox.json
-d3b6q2ou5kp8ke.cloudfront.net	playback	royzhu36/TVBoxConfig/tvbox.json
-d3d85c7qkywguj.cloudfront.net	playback	royzhu36/TVBoxConfig/tvbox.json
-d3k8wzt41aflvx.cloudfront.net	playback	royzhu36/TVBoxConfig/tvbox.json
-d3pnbvng3bx2nj.cloudfront.net	playback	royzhu36/TVBoxConfig/tvbox.json
-d3qs3d2rkhfqrt.cloudfront.net	playback	royzhu36/TVBoxConfig/tvbox.json
-d4whmvwm0rdvi.cloudfront.net	playback	royzhu36/TVBoxConfig/tvbox.json
-d63fabad.wurl.com	playback	royzhu36/TVBoxConfig/tvbox.json
-dadiapi.com	api	qianqikun/LunaTV-config/LunaTV-config.json, zhw350442248/tvbox-source/tvbox-config-full.json
-dash2.antik.sk	playback	royzhu36/TVBoxConfig/tvbox.json
-dash3.antik.sk	playback	royzhu36/TVBoxConfig/tvbox.json
-dash4.antik.sk	playback	royzhu36/TVBoxConfig/tvbox.json
-db34cc6127ac459db55cab5f97cd66b9.mediatailor.us-west-2.amazonaws.com	playback	royzhu36/TVBoxConfig/tvbox.json
-dethich.pw	playback	royzhu36/TVBoxConfig/tvbox.json
-di-yx2saj20.vo.lswcdn.net	playback	royzhu36/TVBoxConfig/tvbox.json
-dipdxjic51jcl.cloudfront.net	playback	royzhu36/TVBoxConfig/tvbox.json
-directes-tv-cat.3catdirectes.cat	playback	royzhu36/TVBoxConfig/tvbox.json
-directes-tv-int.3catdirectes.cat	playback	royzhu36/TVBoxConfig/tvbox.json
-distribution.sportitalialive.it	playback	royzhu36/TVBoxConfig/tvbox.json
-dnf08l6u6uxnz.cloudfront.net	playback	royzhu36/TVBoxConfig/tvbox.json
+dadiapi.com	api	qianqikun/LunaTV-config/LunaTV-config.json
 down.nigx.cn	playback	Leingy/tvbox-config/tvbox.json
-drk6xq0vhn.gpcdn.net	playback	royzhu36/TVBoxConfig/tvbox.json
-dtv.vol.net.ua	playback	royzhu36/TVBoxConfig/tvbox.json
-e3be9ac5.wurl.com	playback	royzhu36/TVBoxConfig/tvbox.json
-edge-001.streamup.eu	playback	royzhu36/TVBoxConfig/tvbox.json
-edge59.dc.beltelecom.by	playback	royzhu36/TVBoxConfig/tvbox.json
+dyttandroid04-1372779881.cos.ap-shanghai.myqcloud.com	api	520pt/qist-lunatv-config/LunaTV-config-all.json
 epg.112114.xyz	image	Leingy/tvbox-config/tvbox.json, jovian-zhibai/tvbox-sync-config/output/tvbox443.json
-ffzy.tv	api	Leingy/tvbox-config/tvbox.json, lbr498462614/tvbox-config/tvbox-clean.json
+epg.pw	playback	520pt/qist-lunatv-config/LunaTV-config-all.json, 520pt/qist-lunatv-config/LunaTV-config.json
+ffzy.tv	api	520pt/qist-lunatv-config/LunaTV-config-all.json, 520pt/qist-lunatv-config/LunaTV-config.json, Leingy/tvbox-config/tvbox.json, lbr498462614/tvbox-config/tvbox-clean.json
 ffzy1.tv	api	Leingy/tvbox-config/tvbox.json, jovian-zhibai/tvbox-sync-config/output/tvbox443.json
-fhapi9.com	api	qianqikun/LunaTV-config/LunaTV-config.json, zhw350442248/tvbox-source/tvbox-config-full.json
-fighthls.persiana.live	playback	royzhu36/TVBoxConfig/tvbox.json
+fhapi9.com	api	qianqikun/LunaTV-config/LunaTV-config.json
 files.catbox.moe	api	Leingy/tvbox-config/tvbox.json
-freecast-lukentvlive.vgcdn.net	playback	royzhu36/TVBoxConfig/tvbox.json
-freem3u.xyz	playback	royzhu36/TVBoxConfig/tvbox.json
 git.acwing.com	api	hkuc/tvbox-config/tv/0/Dong-learn9_tvbox2.json
 git.yylx.win	api	Leingy/tvbox-config/tvbox.json
-h.jcp.live.opencaster.com	playback	royzhu36/TVBoxConfig/tvbox.json
-h5cdn3.kylintv.tv	playback	royzhu36/TVBoxConfig/tvbox.json
-hdl4.hzzdkj.cn	playback	royzhu36/TVBoxConfig/tvbox.json
+haiwaikan.com	api	cyccdma-jim/cinema-config/config.json
 hhjx.hhplayer.com	playback	Leingy/tvbox-config/tvbox.json
-hhzyapi.com	api	Leingy/tvbox-config/tvbox.json, joneylee1978-lab/my-tvbox-config/tvbox_test.json, joneylee1978-lab/my-tvbox-config/tvbox_windows_http_only.json, qianqikun/LunaTV-config/LunaTV-config.json, royzhu36/TVBoxConfig/tvbox.json, zhw350442248/tvbox-source/tvbox-config-full.json
-hls.tvabierta.net	playback	royzhu36/TVBoxConfig/tvbox.json
-hrtv.118138.xyz	playback	royzhu36/TVBoxConfig/tvbox.json
-hsckzy.xyz	api	qianqikun/LunaTV-config/LunaTV-config.json, zhw350442248/tvbox-source/tvbox-config-full.json
+hhzyapi.com	api	Leingy/tvbox-config/tvbox.json, joneylee1978-lab/my-tvbox-config/tvbox_test.json, joneylee1978-lab/my-tvbox-config/tvbox_windows_http_only.json, qianqikun/LunaTV-config/LunaTV-config.json
+hsckzy.xyz	api	qianqikun/LunaTV-config/LunaTV-config.json
 hshw-dts.videocc.net	playback	manual:user-request
-huaweicdn.hb.chinamobile.com	playback	royzhu36/TVBoxConfig/tvbox.json
 huayong.net	playback	Leingy/tvbox-config/tvbox.json, lbr498462614/tvbox-config/tvbox-clean.json
-ikunzyapi.com	api	Leingy/tvbox-config/tvbox.json, hkuc/tvbox-config/tv/0/Dong-learn9_tvbox2.json, qianqikun/LunaTV-config/LunaTV-config.json, zhw350442248/tvbox-source/tvbox-config-full.json
-imn-live.esite-lab.com	playback	royzhu36/TVBoxConfig/tvbox.json
-iqiyizyapi.com	api	qianqikun/LunaTV-config/LunaTV-config.json, zhw350442248/tvbox-source/tvbox-config-full.json
-itv666.cc	image	xycvip/tvbox-ysc-config/config/sources.json
-jiejie.uk	playback	Leingy/tvbox-config/tvbox.json
+ikunzyapi.com	api	Leingy/tvbox-config/tvbox.json, hkuc/tvbox-config/tv/0/Dong-learn9_tvbox2.json, qianqikun/LunaTV-config/LunaTV-config.json
+iqiyizyapi.com	api	qianqikun/LunaTV-config/LunaTV-config.json
+jiejie.uk	playback	Leingy/tvbox-config/tvbox.json, cyccdma-jim/cinema-config/config.json
 jihulab.com	api	Leingy/tvbox-config/tvbox.json, jovian-zhibai/tvbox-sync-config/output/tvbox443.json
-jinyingzy.com	api	lbr498462614/tvbox-config/tvbox-clean.json, qianqikun/LunaTV-config/LunaTV-config.json, zhw350442248/tvbox-source/tvbox-config-full.json
-jkunzyapi.com	api	qianqikun/LunaTV-config/LunaTV-config.json, zhw350442248/tvbox-source/tvbox-config-full.json
-jmp2.uk	playback	royzhu36/TVBoxConfig/tvbox.json
-jrtv-live.ercdn.net	playback	royzhu36/TVBoxConfig/tvbox.json
-jszyapi.com	api	Leingy/tvbox-config/tvbox.json, joneylee1978-lab/my-tvbox-config/tvbox_test.json, lbr498462614/tvbox-config/tvbox-clean.json, qianqikun/LunaTV-config/LunaTV-config.json, zhw350442248/tvbox-source/tvbox-config-full.json
+jinyingzy.com	api	lbr498462614/tvbox-config/tvbox-clean.json, qianqikun/LunaTV-config/LunaTV-config.json
+jkunzyapi.com	api	qianqikun/LunaTV-config/LunaTV-config.json
+jszyapi.com	api	520pt/qist-lunatv-config/LunaTV-config-all.json, 520pt/qist-lunatv-config/LunaTV-config.json, Leingy/tvbox-config/tvbox.json, joneylee1978-lab/my-tvbox-config/tvbox_test.json, lbr498462614/tvbox-config/tvbox-clean.json, qianqikun/LunaTV-config/LunaTV-config.json
 jx.777jiexi.com	playback	Leingy/tvbox-config/tvbox.json
 jx.77flv.cc	playback	Leingy/tvbox-config/tvbox.json, lbr498462614/tvbox-config/tvbox-clean.json
-jx.aidouer.net	playback	Leingy/tvbox-config/tvbox.json
+jx.aidouer.net	playback	Leingy/tvbox-config/tvbox.json, cyccdma-jim/cinema-config/config.json
 jx.hls.one	playback	Leingy/tvbox-config/tvbox.json, lbr498462614/tvbox-config/tvbox-clean.json
-jx.m3u8.pw	playback	Leingy/tvbox-config/tvbox.json, lbr498462614/tvbox-config/tvbox-clean.json
-jx.m3u8.tv	playback	Leingy/tvbox-config/tvbox.json, lbr498462614/tvbox-config/tvbox-clean.json
+jx.m3u8.pw	playback	Leingy/tvbox-config/tvbox.json, cyccdma-jim/cinema-config/config.json, lbr498462614/tvbox-config/tvbox-clean.json
+jx.m3u8.tv	playback	Leingy/tvbox-config/tvbox.json, cyccdma-jim/cinema-config/config.json, lbr498462614/tvbox-config/tvbox-clean.json
 jx.nnxv.cn	playback	Leingy/tvbox-config/tvbox.json, lbr498462614/tvbox-config/tvbox-clean.json
 jx.wujinkk.com	playback	Leingy/tvbox-config/tvbox.json, lbr498462614/tvbox-config/tvbox-clean.json
-jx.xmflv.com	playback	Leingy/tvbox-config/tvbox.json, hkuc/tvbox-config/tv/0/Dong-learn9_tvbox2.json, jovian-zhibai/tvbox-sync-config/output/tvbox443.json, lbr498462614/tvbox-config/tvbox-clean.json
-jx.xyflv.cc	playback	Leingy/tvbox-config/tvbox.json
+jx.xmflv.com	playback	Leingy/tvbox-config/tvbox.json, cyccdma-jim/cinema-config/config.json, hkuc/tvbox-config/tv/0/Dong-learn9_tvbox2.json, jovian-zhibai/tvbox-sync-config/output/tvbox443.json, lbr498462614/tvbox-config/tvbox-clean.json
+jx.xyflv.cc	playback	Leingy/tvbox-config/tvbox.json, cyccdma-jim/cinema-config/config.json
 jx.xymp4.cc	playback	Leingy/tvbox-config/tvbox.json, lbr498462614/tvbox-config/tvbox-clean.json
-jx.yparse.com	playback	Leingy/tvbox-config/tvbox.json, lbr498462614/tvbox-config/tvbox-clean.json
+jx.yparse.com	playback	Leingy/tvbox-config/tvbox.json, cyccdma-jim/cinema-config/config.json, lbr498462614/tvbox-config/tvbox-clean.json
 jyzyapi.com	api	lbr498462614/tvbox-config/tvbox-clean.json, qianqikun/LunaTV-config/LunaTV-config.json
-kanal75xto-llhls.akamaized.net	playback	royzhu36/TVBoxConfig/tvbox.json
-kwtsplta.cdn.mangomolo.com	playback	royzhu36/TVBoxConfig/tvbox.json
-kwtspta.cdn.mangomolo.com	playback	royzhu36/TVBoxConfig/tvbox.json
-lbapi9.com	api	qianqikun/LunaTV-config/LunaTV-config.json, zhw350442248/tvbox-source/tvbox-config-full.json
-lbapiby.com	api	qianqikun/LunaTV-config/LunaTV-config.json, zhw350442248/tvbox-source/tvbox-config-full.json
-lightning-tracesport-samsungau.amagi.tv	playback	royzhu36/TVBoxConfig/tvbox.json
-linear-253.frequency.stream	playback	royzhu36/TVBoxConfig/tvbox.json
-live-3.otcnet.ru	playback	royzhu36/TVBoxConfig/tvbox.json
-live-embed.supertennix.hiway.media	playback	royzhu36/TVBoxConfig/tvbox.json
-live-evg8.tv360.bitel.com.pe	playback	royzhu36/TVBoxConfig/tvbox.json
-live-us1.thaimomo.com	playback	royzhu36/TVBoxConfig/tvbox.json
+lanyingjisu.oss-cn-wuhan-lr.aliyuncs.com	api	520pt/qist-lunatv-config/LunaTV-config-all.json
+lbapi9.com	api	qianqikun/LunaTV-config/LunaTV-config.json
+lbapiby.com	api	qianqikun/LunaTV-config/LunaTV-config.json
+libvio.host	api	520pt/qist-lunatv-config/LunaTV-config-all.json
 live.fanmingming.com	image	hkuc/tvbox-config/tv/0/Dong-learn9_tvbox2.json
-live.koryocdn.org	playback	royzhu36/TVBoxConfig/tvbox.json
-live.mnb.mn	playback	royzhu36/TVBoxConfig/tvbox.json
-live.teleradiocom.tj	playback	royzhu36/TVBoxConfig/tvbox.json
-live01-cn-ali.kdptepw.cn	playback	royzhu36/TVBoxConfig/tvbox.json
-live20.bozztv.com	playback	royzhu36/TVBoxConfig/tvbox.json
-live3.tdm.com.mo	playback	royzhu36/TVBoxConfig/tvbox.json
-live4dai.antenaplay.ro	playback	royzhu36/TVBoxConfig/tvbox.json
-livealone302.iqilu.com	playback	royzhu36/TVBoxConfig/tvbox.json
-liveout.btzx.com.cn	playback	royzhu36/TVBoxConfig/tvbox.json
-livestream.lumpentv.com.ar	playback	royzhu36/TVBoxConfig/tvbox.json
-livetr.teleromagna.it	playback	royzhu36/TVBoxConfig/tvbox.json
+live.zbds.top	playback	520pt/qist-lunatv-config/LunaTV-config-all.json, 520pt/qist-lunatv-config/LunaTV-config.json
 lzizy1.com	api	Leingy/tvbox-config/tvbox.json, lbr498462614/tvbox-config/tvbox-clean.json
 m.789bh.com	playback	Leingy/tvbox-config/tvbox.json
 m.cfkj86.com	playback	hkuc/tvbox-config/tv/0/Dong-learn9_tvbox2.json
-m3u8.apiyhzy.com	api	qianqikun/LunaTV-config/LunaTV-config.json, zhw350442248/tvbox-source/tvbox-config-full.json
-mainstreammedia-worldoffreesportsintl-rakuten.amagi.tv	playback	royzhu36/TVBoxConfig/tvbox.json
-master.tucableip.com	playback	royzhu36/TVBoxConfig/tvbox.json
-mgv-awapa.akamaized.net	playback	royzhu36/TVBoxConfig/tvbox.json
-mn-nl.mncdn.com	playback	royzhu36/TVBoxConfig/tvbox.json
-mrtvott.com	playback	royzhu36/TVBoxConfig/tvbox.json
-mts1.iptv-playoutcenter.de	playback	royzhu36/TVBoxConfig/tvbox.json
-mumbai-edge.smartplaytv.in	playback	royzhu36/TVBoxConfig/tvbox.json
+m.ting15.com	api	520pt/qist-lunatv-config/LunaTV-config-all.json
+m3u8.apiyhzy.com	api	qianqikun/LunaTV-config/LunaTV-config.json
 mv.wogg.link	api	Leingy/tvbox-config/tvbox.json, jovian-zhibai/tvbox-sync-config/output/tvbox443.json
-na.linear.zype.com	playback	royzhu36/TVBoxConfig/tvbox.json
-naixxzy.com	api	qianqikun/LunaTV-config/LunaTV-config.json, zhw350442248/tvbox-source/tvbox-config-full.json
-ncdn.telewebion.ir	playback	royzhu36/TVBoxConfig/tvbox.json
-ngtrk.dc.beltelecom.by	playback	royzhu36/TVBoxConfig/tvbox.json
-nhl-firetv.amagi.tv	playback	royzhu36/TVBoxConfig/tvbox.json
-nosignal1.antenaplay.ro	playback	royzhu36/TVBoxConfig/tvbox.json
-ocshls-2-olympicchannel.akamaized.net	playback	royzhu36/TVBoxConfig/tvbox.json
+naixxzy.com	api	qianqikun/LunaTV-config/LunaTV-config.json
+notabug.org	api	cyccdma-jim/cinema-config/config.json
+ntfeiyu.com	api	520pt/qist-lunatv-config/LunaTV-config-all.json
 okjx.cc	playback	Leingy/tvbox-config/tvbox.json, lbr498462614/tvbox-config/tvbox-clean.json
-p2100.net	api	qianqikun/LunaTV-config/LunaTV-config.json, zhw350442248/tvbox-source/tvbox-config-full.json
-pac12-firetv.amagi.tv	playback	royzhu36/TVBoxConfig/tvbox.json
-pan.qiaoji8.com	playback	Leingy/tvbox-config/tvbox.json
+p2100.net	api	qianqikun/LunaTV-config/LunaTV-config.json
+pan.qiaoji8.com	playback	Leingy/tvbox-config/tvbox.json, cyccdma-jim/cinema-config/config.json
 pan.quark.cn	api	Leingy/tvbox-config/tvbox.json
 pandown.pro	playback	Leingy/tvbox-config/tvbox.json, lbr498462614/tvbox-config/tvbox-clean.json
-partneta.cdn.mgmlcdn.com	playback	royzhu36/TVBoxConfig/tvbox.json
-pb-wm04vonaerv0k.akamaized.net	playback	royzhu36/TVBoxConfig/tvbox.json
 pl.a6club.com	playback	Leingy/tvbox-config/tvbox.json, lbr498462614/tvbox-config/tvbox-clean.json
 play.dyttzyv.com	playback	manual:user-request
-primetv.cc.cd	playback	royzhu36/TVBoxConfig/tvbox.json
-pz.v88.qzz.io	api	zhw350442248/tvbox-source/tvbox-config-full.json
-racingvic-i.akamaized.net	playback	royzhu36/TVBoxConfig/tvbox.json
-rally-tv-live.akamaized.net	playback	royzhu36/TVBoxConfig/tvbox.json
-raycom-accdn-firetv.amagi.tv	playback	royzhu36/TVBoxConfig/tvbox.json
-rbmn-live.akamaized.net	playback	royzhu36/TVBoxConfig/tvbox.json
-real-vk.proxy.nellaiiptv.com	playback	royzhu36/TVBoxConfig/tvbox.json
-rightsboosterltd-scl-1-eu.rakuten.wurl.tv	playback	royzhu36/TVBoxConfig/tvbox.json
-rightsboosterltd-scl-2-eu.rakuten.wurl.tv	playback	royzhu36/TVBoxConfig/tvbox.json
-rmtv.akamaized.net	playback	royzhu36/TVBoxConfig/tvbox.json
-rnttwmjcin.turknet.ercdn.net	playback	royzhu36/TVBoxConfig/tvbox.json
-rpn.bozztv.com	playback	royzhu36/TVBoxConfig/tvbox.json
-samitaorigin.tangotv.in	playback	royzhu36/TVBoxConfig/tvbox.json
+pomo.mom	api	520pt/qist-lunatv-config/LunaTV-config-all.json
+sd.sduc.live	api	520pt/qist-lunatv-config/LunaTV-config-all.json
+sdapi.wjwyms.com	api	520pt/qist-lunatv-config/LunaTV-config-all.json
 sdzyapi.com	api	Leingy/tvbox-config/tvbox.json, lbr498462614/tvbox-config/tvbox-clean.json
-shayuapi.com	api	qianqikun/LunaTV-config/LunaTV-config.json, zhw350442248/tvbox-source/tvbox-config-full.json
-siwazyw.tv	api	qianqikun/LunaTV-config/LunaTV-config.json, zhw350442248/tvbox-source/tvbox-config-full.json
-skylivetab-new.akamaized.net	playback	royzhu36/TVBoxConfig/tvbox.json
-skynewsau-live-premium.akamaized.net	playback	royzhu36/TVBoxConfig/tvbox.json
-sportsgrid-tribal.amagi.tv	playback	royzhu36/TVBoxConfig/tvbox.json
-srvx1.selftv.video	playback	royzhu36/TVBoxConfig/tvbox.json
-st2.mediabay.tv	playback	royzhu36/TVBoxConfig/tvbox.json
-stmv2.voxtvhd.com.br	playback	royzhu36/TVBoxConfig/tvbox.json
-stream-us-east-1.getpublica.com	playback	royzhu36/TVBoxConfig/tvbox.json
-stream.mcquack.net	playback	royzhu36/TVBoxConfig/tvbox.json
-stream.realitatea.net	playback	royzhu36/TVBoxConfig/tvbox.json
-stream3.cinerama.uz	playback	royzhu36/TVBoxConfig/tvbox.json
-stream8.cinerama.uz	playback	royzhu36/TVBoxConfig/tvbox.json
-streaming.astrakhan.ru	playback	royzhu36/TVBoxConfig/tvbox.json
-streams2.sofast.tv	playback	royzhu36/TVBoxConfig/tvbox.json
-strhls.streamakaci.tv	playback	royzhu36/TVBoxConfig/tvbox.json
-subocaiji.com	api	joneylee1978-lab/my-tvbox-config/tvbox_test.json, qianqikun/LunaTV-config/LunaTV-config.json, zhw350442248/tvbox-source/tvbox-config-full.json
+seedog.cc	api	520pt/qist-lunatv-config/LunaTV-config-all.json
+shayuapi.com	api	qianqikun/LunaTV-config/LunaTV-config.json
+siwazyw.tv	api	qianqikun/LunaTV-config/LunaTV-config.json
+skykb.com	api	520pt/qist-lunatv-config/LunaTV-config-all.json
+subocaiji.com	api	joneylee1978-lab/my-tvbox-config/tvbox_test.json, qianqikun/LunaTV-config/LunaTV-config.json
 subocj.com	api	lbr498462614/tvbox-config/tvbox-clean.json
 subozy.com	api	lbr498462614/tvbox-config/tvbox-clean.json
-suoniapi.com	api	Leingy/tvbox-config/tvbox.json, joneylee1978-lab/my-tvbox-config/tvbox_test.json, joneylee1978-lab/my-tvbox-config/tvbox_windows_http_only.json, jovian-zhibai/tvbox-sync-config/output/tvbox443.json, lbr498462614/tvbox-config/tvbox-clean.json, qianqikun/LunaTV-config/LunaTV-config.json, zhw350442248/tvbox-source/tvbox-config-full.json
-svs.itworkscdn.net	playback	royzhu36/TVBoxConfig/tvbox.json
+suoniapi.com	api	520pt/qist-lunatv-config/LunaTV-config-all.json, Leingy/tvbox-config/tvbox.json, cyccdma-jim/cinema-config/config.json, joneylee1978-lab/my-tvbox-config/tvbox_test.json, joneylee1978-lab/my-tvbox-config/tvbox_windows_http_only.json, jovian-zhibai/tvbox-sync-config/output/tvbox443.json, lbr498462614/tvbox-config/tvbox-clean.json, qianqikun/LunaTV-config/LunaTV-config.json
 szyyds.cn	api	Leingy/tvbox-config/tvbox.json
 taopianapi.com	api	Leingy/tvbox-config/tvbox.json, lbr498462614/tvbox-config/tvbox-clean.json
-tencentplaygsm.gztv.com	playback	royzhu36/TVBoxConfig/tvbox.json
-thm-it-roku.otteravision.com	playback	royzhu36/TVBoxConfig/tvbox.json
-thzy1.me	api	qianqikun/LunaTV-config/LunaTV-config.json, zhw350442248/tvbox-source/tvbox-config-full.json
-tjktv-live.tjk.org	playback	royzhu36/TVBoxConfig/tvbox.json
-trt.daioncdn.net	playback	royzhu36/TVBoxConfig/tvbox.json
-tv.streambox.fr	playback	royzhu36/TVBoxConfig/tvbox.json
-tvextra-hls.b-cdn.net	playback	royzhu36/TVBoxConfig/tvbox.json
-tvr-sport.lg.mncdn.com	playback	royzhu36/TVBoxConfig/tvbox.json
-tvsen5.aynaott.com	playback	royzhu36/TVBoxConfig/tvbox.json
-tvsen5.aynascope.net	playback	royzhu36/TVBoxConfig/tvbox.json
-tvsen7.aynascope.net	playback	royzhu36/TVBoxConfig/tvbox.json
-tvturf4.janus.cl	playback	royzhu36/TVBoxConfig/tvbox.json
-tyyszy.com	api	Leingy/tvbox-config/tvbox.json, lbr498462614/tvbox-config/tvbox-clean.json, qianqikun/LunaTV-config/LunaTV-config.json, zhw350442248/tvbox-source/tvbox-config-full.json
-unlimited6-cl.dps.live	playback	royzhu36/TVBoxConfig/tvbox.json
+thzy1.me	api	qianqikun/LunaTV-config/LunaTV-config.json
+tv.yydsys.top	api	520pt/qist-lunatv-config/LunaTV-config-all.json
+tyyszy.com	api	520pt/qist-lunatv-config/LunaTV-config-all.json, Leingy/tvbox-config/tvbox.json, lbr498462614/tvbox-config/tvbox-clean.json, qianqikun/LunaTV-config/LunaTV-config.json
 up.mediy.cn	image	Leingy/tvbox-config/tvbox.json
+v.rbotv.cn	api	520pt/qist-lunatv-config/LunaTV-config-all.json
 video.adminqt.cn	api	Leingy/tvbox-config/tvbox.json
 vip.lianfaka.com	playback	Leingy/tvbox-config/tvbox.json
-vips-livecdn.fptplay.net	playback	royzhu36/TVBoxConfig/tvbox.json
-w.junce.dpdns.org	image	Leingy/tvbox-config/tvbox.json, xycvip/tvbox-ysc-config/config/sources.json
+w.junce.dpdns.org	image	Leingy/tvbox-config/tvbox.json
 web.zzdj.cc	api	Leingy/tvbox-config/tvbox.json
-webstream.multistream.it	playback	royzhu36/TVBoxConfig/tvbox.json
-wolongzyw.com	api	qianqikun/LunaTV-config/LunaTV-config.json, zhw350442248/tvbox-source/tvbox-config-full.json
-wurl120sports.global.transmit.live	playback	royzhu36/TVBoxConfig/tvbox.json
+wolongzyw.com	api	qianqikun/LunaTV-config/LunaTV-config.json
+www.75avi.com	api	520pt/qist-lunatv-config/LunaTV-config-all.json
 www.8090g.cn	playback	Leingy/tvbox-config/tvbox.json
 www.ckplayer.vip	playback	Leingy/tvbox-config/tvbox.json, lbr498462614/tvbox-config/tvbox-clean.json
 www.cttv.vip	api	jovian-zhibai/tvbox-sync-config/config/sources.json
+www.dora-video.cn	api	520pt/qist-lunatv-config/LunaTV-config-all.json
 www.feisuzyapi.com	api	Leingy/tvbox-config/tvbox.json
-www.heiliaozyapi.com	api	zhw350442248/tvbox-source/tvbox-config-full.json
+www.fmcf.fun	api	520pt/qist-lunatv-config/LunaTV-config-all.json
+www.hdmoli.me	api	520pt/qist-lunatv-config/LunaTV-config-all.json
+www.hjzhencai.top	api	520pt/qist-lunatv-config/LunaTV-config-all.json
 www.hktvyun.com	api	Leingy/tvbox-config/tvbox.json
-www.hongniuzy2.com	api	Leingy/tvbox-config/tvbox.json, lbr498462614/tvbox-config/tvbox-clean.json, qianqikun/LunaTV-config/LunaTV-config.json, royzhu36/TVBoxConfig/tvbox.json, zhw350442248/tvbox-source/tvbox-config-full.json
-www.huyaapi.com	api	Leingy/tvbox-config/tvbox.json, lbr498462614/tvbox-config/tvbox-clean.json, qianqikun/LunaTV-config/LunaTV-config.json, zhw350442248/tvbox-source/tvbox-config-full.json
-www.jingpinx.com	api	qianqikun/LunaTV-config/LunaTV-config.json, zhw350442248/tvbox-source/tvbox-config-full.json
+www.hongniuzy2.com	api	Leingy/tvbox-config/tvbox.json, lbr498462614/tvbox-config/tvbox-clean.json, qianqikun/LunaTV-config/LunaTV-config.json
+www.huyaapi.com	api	Leingy/tvbox-config/tvbox.json, lbr498462614/tvbox-config/tvbox-clean.json, qianqikun/LunaTV-config/LunaTV-config.json
+www.jingpinx.com	api	qianqikun/LunaTV-config/LunaTV-config.json
 www.kuqimv.com	playback	Leingy/tvbox-config/tvbox.json
-www.kxgav.com	api	qianqikun/LunaTV-config/LunaTV-config.json, zhw350442248/tvbox-source/tvbox-config-full.json
-www.mdzyapi.com	api	joneylee1978-lab/my-tvbox-config/tvbox_test.json, joneylee1978-lab/my-tvbox-config/tvbox_windows_http_only.json, lbr498462614/tvbox-config/tvbox-clean.json, qianqikun/LunaTV-config/LunaTV-config.json, zhw350442248/tvbox-source/tvbox-config-full.json
-www.msnii.com	api	qianqikun/LunaTV-config/LunaTV-config.json, zhw350442248/tvbox-source/tvbox-config-full.json
+www.kxgav.com	api	qianqikun/LunaTV-config/LunaTV-config.json
+www.mdzyapi.com	api	joneylee1978-lab/my-tvbox-config/tvbox_test.json, joneylee1978-lab/my-tvbox-config/tvbox_windows_http_only.json, lbr498462614/tvbox-config/tvbox-clean.json, qianqikun/LunaTV-config/LunaTV-config.json
+www.mochadj.com	api	520pt/qist-lunatv-config/LunaTV-config-all.json
+www.msnii.com	api	qianqikun/LunaTV-config/LunaTV-config.json
 www.pangujiexi.com	playback	Leingy/tvbox-config/tvbox.json
-www.pgxdy.com	api	qianqikun/LunaTV-config/LunaTV-config.json, zhw350442248/tvbox-source/tvbox-config-full.json
-www.playm3u8.cn	playback	Leingy/tvbox-config/tvbox.json, lbr498462614/tvbox-config/tvbox-clean.json
+www.pgxdy.com	api	qianqikun/LunaTV-config/LunaTV-config.json
+www.playm3u8.cn	playback	Leingy/tvbox-config/tvbox.json, cyccdma-jim/cinema-config/config.json, lbr498462614/tvbox-config/tvbox-clean.json
 www.pouyun.com	playback	Leingy/tvbox-config/tvbox.json
-www.xiangjiaozyw.com	api	zhw350442248/tvbox-source/tvbox-config-full.json
-www.xxibaozyw.com	api	qianqikun/LunaTV-config/LunaTV-config.json, zhw350442248/tvbox-source/tvbox-config-full.json
-www.xyflv.cc	playback	Leingy/tvbox-config/tvbox.json, lbr498462614/tvbox-config/tvbox-clean.json
+www.wogg.live	api	520pt/qist-lunatv-config/LunaTV-config-all.json
+www.xb6v.com	api	520pt/qist-lunatv-config/LunaTV-config-all.json
+www.xxibaozyw.com	api	qianqikun/LunaTV-config/LunaTV-config.json
+www.xyflv.cc	playback	Leingy/tvbox-config/tvbox.json, cyccdma-jim/cinema-config/config.json, lbr498462614/tvbox-config/tvbox-clean.json
 www.yemu.xyz	playback	Leingy/tvbox-config/tvbox.json, lbr498462614/tvbox-config/tvbox-clean.json
-www.yyzywcj.com	api	qianqikun/LunaTV-config/LunaTV-config.json, zhw350442248/tvbox-source/tvbox-config-full.json
-wwzy.tv	api	qianqikun/LunaTV-config/LunaTV-config.json, zhw350442248/tvbox-source/tvbox-config-full.json
+www.yyzywcj.com	api	qianqikun/LunaTV-config/LunaTV-config.json
+www.zxfmj.com	api	520pt/qist-lunatv-config/LunaTV-config-all.json
+wwzy.tv	api	qianqikun/LunaTV-config/LunaTV-config.json
+xhban.xyz	api	520pt/qist-lunatv-config/LunaTV-config-all.json
 xhww.fun	playback	hkuc/tvbox-config/tv/0/Dong-learn9_tvbox2.json
 xhztv.top	api	Leingy/tvbox-config/tvbox.json
 xiguazy.tv	api	lbr498462614/tvbox-config/tvbox-clean.json
 xingba111.com	api	qianqikun/LunaTV-config/LunaTV-config.json
 xiutan.shiyifacai.com	playback	Leingy/tvbox-config/tvbox.json, hkuc/tvbox-config/tv/0/Dong-learn9_tvbox2.json
 xiuxiu-pro.meitudata.com	image	Leingy/tvbox-config/tvbox.json
+xkykmovie.com	api	520pt/qist-lunatv-config/LunaTV-config-all.json
 xn--ihqu10cn4c.xn--z7x900a.live	playback	Leingy/tvbox-config/tvbox.json
-xsd.sdzyapi.com	api	qianqikun/LunaTV-config/LunaTV-config.json, zhw350442248/tvbox-source/tvbox-config-full.json
+xpgandroid03-1372779881.cos.ap-beijing.myqcloud.com	api	520pt/qist-lunatv-config/LunaTV-config-all.json
+xsayang.fun	api	520pt/qist-lunatv-config/LunaTV-config-all.json
+xsd.sdzyapi.com	api	qianqikun/LunaTV-config/LunaTV-config.json
+xunlei8.me	api	520pt/qist-lunatv-config/LunaTV-config-all.json
 yemu.xyz	playback	Leingy/tvbox-config/tvbox.json, lbr498462614/tvbox-config/tvbox-clean.json
 ylu.cc	playback	Leingy/tvbox-config/tvbox.json, lbr498462614/tvbox-config/tvbox-clean.json
 yparse.ik9.cc	playback	Leingy/tvbox-config/tvbox.json, lbr498462614/tvbox-config/tvbox-clean.json
 ys.cxkjg.cn	api	lbr498462614/tvbox-config/tvbox-clean.json
-zuidazy.me	api	qianqikun/LunaTV-config/LunaTV-config.json, zhw350442248/tvbox-source/tvbox-config-full.json
+zuidazy.me	api	qianqikun/LunaTV-config/LunaTV-config.json
 zy.qiaoji8.com	playback	Leingy/tvbox-config/tvbox.json, lbr498462614/tvbox-config/tvbox-clean.json
