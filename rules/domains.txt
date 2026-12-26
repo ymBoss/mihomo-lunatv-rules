@@ -1,84 +1,105 @@
 11.112114.xyz	image	lbr498462614/tvbox-config/tvbox-clean.json
 123.666291.xyz	api	520pt/qist-lunatv-config/LunaTV-config-all.json
-155api.com	api	tyuecode/TVBox-config/seed/TVbox完整版.json, tyuecode/TVBox-config/seed/TVbox精简成人版.json
+155api.com	api	looomix/Box-Configs/api/tvbox.json, qianqikun/LunaTV-config/LunaTV-config.json
 1848463092.cdn.123clouddisk.com	api	520pt/qist-lunatv-config/LunaTV-config-all.json
 1851089669.cdn.123clouddisk.com	api	520pt/qist-lunatv-config/LunaTV-config-all.json
-360zy.com	api	520pt/qist-lunatv-config/LunaTV-config-all.json, 520pt/qist-lunatv-config/LunaTV-config.json, hkuc/tvbox-config/tv/0/Dong-learn9_tvbox2.json, lbr498462614/tvbox-config/tvbox-clean.json, tyuecode/TVBox-config/seed/TVbox完整版.json, tyuecode/TVBox-config/seed/TVbox精简成人版.json
+360zy.com	api	520pt/qist-lunatv-config/LunaTV-config-all.json, 520pt/qist-lunatv-config/LunaTV-config.json, hkuc/tvbox-config/tv/0/Dong-learn9_tvbox2.json, lbr498462614/tvbox-config/tvbox-clean.json, qianqikun/LunaTV-config/LunaTV-config.json
 4kzn.com	api	520pt/qist-lunatv-config/LunaTV-config-all.json
 6.789bh.com	playback	Leingy/tvbox-config/tvbox.json
-91md.me	api	tyuecode/TVBox-config/seed/TVbox完整版.json, tyuecode/TVBox-config/seed/TVbox精简成人版.json
+91md.me	api	looomix/Box-Configs/api/tvbox.json, qianqikun/LunaTV-config/LunaTV-config.json
 alist.xn--z7x900a.live	api	Leingy/tvbox-config/tvbox.json
 allinadmin.oss-cn-hangzhou.aliyuncs.com	api	520pt/qist-lunatv-config/LunaTV-config-all.json
-aosikazy.com	api	tyuecode/TVBox-config/seed/TVbox完整版.json
-api.1080zyku.com	api	tyuecode/TVBox-config/seed/TVbox完整版.json, tyuecode/TVBox-config/seed/TVbox精简成人版.json
-api.apibdzy.com	api	520pt/qist-lunatv-config/LunaTV-config-all.json, 520pt/qist-lunatv-config/LunaTV-config.json, Leingy/tvbox-config/tvbox.json, lbr498462614/tvbox-config/tvbox-clean.json, tyuecode/TVBox-config/seed/TVbox完整版.json, tyuecode/TVBox-config/seed/TVbox精简成人版.json
-api.ddapi.cc	api	lbr498462614/tvbox-config/tvbox-clean.json, tyuecode/TVBox-config/seed/TVbox完整版.json, tyuecode/TVBox-config/seed/TVbox精简成人版.json
-api.douapi.cc	api	tyuecode/TVBox-config/seed/TVbox完整版.json
+aosikazy.com	api	looomix/Box-Configs/api/tvbox.json, qianqikun/LunaTV-config/LunaTV-config.json
+api.1080zyku.com	api	looomix/Box-Configs/api/tvbox.json
+api.apibdzy.com	api	520pt/qist-lunatv-config/LunaTV-config-all.json, 520pt/qist-lunatv-config/LunaTV-config.json, Leingy/tvbox-config/tvbox.json, lbr498462614/tvbox-config/tvbox-clean.json, looomix/Box-Configs/api/tvbox.json
+api.bwzyz.com	api	qianqikun/LunaTV-config/LunaTV-config.json
+api.ddapi.cc	api	lbr498462614/tvbox-config/tvbox-clean.json, looomix/Box-Configs/api/tvbox.json, qianqikun/LunaTV-config/LunaTV-config.json
+api.douapi.cc	api	looomix/Box-Configs/api/tvbox.json, qianqikun/LunaTV-config/LunaTV-config.json
 api.dyttcj.com	api	520pt/qist-lunatv-config/LunaTV-config-all.json, 520pt/qist-lunatv-config/LunaTV-config.json
-api.ffzyapi.com	api	tyuecode/TVBox-config/seed/TVbox完整版.json, tyuecode/TVBox-config/seed/TVbox精简成人版.json
-api.guangsuapi.com	api	Leingy/tvbox-config/tvbox.json, lbr498462614/tvbox-config/tvbox-clean.json, tyuecode/TVBox-config/seed/TVbox完整版.json, tyuecode/TVBox-config/seed/TVbox精简成人版.json
-api.heiapi.cc	api	lbr498462614/tvbox-config/tvbox-clean.json
+api.ffzyapi.com	api	looomix/Box-Configs/api/tvbox.json, qianqikun/LunaTV-config/LunaTV-config.json
+api.guangsuapi.com	api	Leingy/tvbox-config/tvbox.json, lbr498462614/tvbox-config/tvbox-clean.json, looomix/Box-Configs/api/tvbox.json, qianqikun/LunaTV-config/LunaTV-config.json
+api.heiapi.cc	api	lbr498462614/tvbox-config/tvbox-clean.json, looomix/Box-Configs/api/tvbox.json
+api.huosuapi.cc	api	looomix/Box-Configs/api/tvbox.json
 api.juliang.live	api	520pt/qist-lunatv-config/LunaTV-config-all.json, 520pt/qist-lunatv-config/LunaTV-config.json
-api.maoyanapi.top	api	lbr498462614/tvbox-config/tvbox-clean.json, tyuecode/TVBox-config/seed/TVbox完整版.json, tyuecode/TVBox-config/seed/TVbox精简成人版.json
+api.maoyanapi.top	api	lbr498462614/tvbox-config/tvbox-clean.json, qianqikun/LunaTV-config/LunaTV-config.json
+api.niuniuzy.me	api	looomix/Box-Configs/api/tvbox.json
+api.okzyw.net	api	looomix/Box-Configs/api/tvbox.json
+api.sexnguon.com	api	qianqikun/LunaTV-config/LunaTV-config.json
+api.souavzy.vip	api	qianqikun/LunaTV-config/LunaTV-config.json
 api.tyun77.cn	playback	Leingy/tvbox-config/tvbox.json, jovian-zhibai/tvbox-sync-config/output/tvbox443.json, lbr498462614/tvbox-config/tvbox-clean.json
-api.ukuapi.com	api	tyuecode/TVBox-config/seed/TVbox完整版.json, tyuecode/TVBox-config/seed/TVbox精简成人版.json
-api.ukuapi88.com	api	520pt/qist-lunatv-config/LunaTV-config-all.json, 520pt/qist-lunatv-config/LunaTV-config.json, tyuecode/TVBox-config/seed/TVbox完整版.json, tyuecode/TVBox-config/seed/TVbox精简成人版.json
+api.ukuapi.com	api	looomix/Box-Configs/api/tvbox.json
+api.ukuapi88.com	api	520pt/qist-lunatv-config/LunaTV-config-all.json, 520pt/qist-lunatv-config/LunaTV-config.json, looomix/Box-Configs/api/tvbox.json
+api.vnzyz.com	api	looomix/Box-Configs/api/tvbox.json
 api.wpsseo.cn	playback	Leingy/tvbox-config/tvbox.json, lbr498462614/tvbox-config/tvbox-clean.json
-api.wujinapi.com	api	520pt/qist-lunatv-config/LunaTV-config-all.json, 520pt/qist-lunatv-config/LunaTV-config.json, lbr498462614/tvbox-config/tvbox-clean.json, tyuecode/TVBox-config/seed/TVbox完整版.json
-api.wujinapi.me	api	tyuecode/TVBox-config/seed/TVbox完整版.json, tyuecode/TVBox-config/seed/TVbox精简成人版.json
-api.wujinapi.net	api	lbr498462614/tvbox-config/tvbox-clean.json
-api.wwzy.tv	api	tyuecode/TVBox-config/seed/TVbox完整版.json, tyuecode/TVBox-config/seed/TVbox精简成人版.json
-api.xiaojizy.live	api	tyuecode/TVBox-config/seed/TVbox完整版.json, tyuecode/TVBox-config/seed/TVbox精简成人版.json
-api.xinlangapi.com	api	Leingy/tvbox-config/tvbox.json, lbr498462614/tvbox-config/tvbox-clean.json, tyuecode/TVBox-config/seed/TVbox完整版.json, tyuecode/TVBox-config/seed/TVbox精简成人版.json
+api.wsyzy.net	api	looomix/Box-Configs/api/tvbox.json
+api.wujinapi.cc	api	looomix/Box-Configs/api/tvbox.json
+api.wujinapi.com	api	520pt/qist-lunatv-config/LunaTV-config-all.json, 520pt/qist-lunatv-config/LunaTV-config.json, lbr498462614/tvbox-config/tvbox-clean.json, looomix/Box-Configs/api/tvbox.json, qianqikun/LunaTV-config/LunaTV-config.json
+api.wujinapi.me	api	looomix/Box-Configs/api/tvbox.json, qianqikun/LunaTV-config/LunaTV-config.json
+api.wujinapi.net	api	lbr498462614/tvbox-config/tvbox-clean.json, looomix/Box-Configs/api/tvbox.json
+api.wwzy.tv	api	qianqikun/LunaTV-config/LunaTV-config.json
+api.xiaojizy.live	api	looomix/Box-Configs/api/tvbox.json, qianqikun/LunaTV-config/LunaTV-config.json
+api.xinlangapi.com	api	Leingy/tvbox-config/tvbox.json, lbr498462614/tvbox-config/tvbox-clean.json, looomix/Box-Configs/api/tvbox.json, qianqikun/LunaTV-config/LunaTV-config.json
 api.yyzy-tv.vip	api	lbr498462614/tvbox-config/tvbox-clean.json
-api.yzzy-api.com	api	tyuecode/TVBox-config/seed/TVbox完整版.json, tyuecode/TVBox-config/seed/TVbox精简成人版.json
-api.zuidapi.com	api	520pt/qist-lunatv-config/LunaTV-config-all.json, 520pt/qist-lunatv-config/LunaTV-config.json, tyuecode/TVBox-config/seed/TVbox完整版.json, tyuecode/TVBox-config/seed/TVbox精简成人版.json
+api.yzzy-api.com	api	qianqikun/LunaTV-config/LunaTV-config.json
+api.zuidapi.com	api	520pt/qist-lunatv-config/LunaTV-config-all.json, 520pt/qist-lunatv-config/LunaTV-config.json, looomix/Box-Configs/api/tvbox.json, qianqikun/LunaTV-config/LunaTV-config.json
 apibfzy.com	api	520pt/qist-lunatv-config/LunaTV-config-all.json, 520pt/qist-lunatv-config/LunaTV-config.json
-apidanaizi.com	api	tyuecode/TVBox-config/seed/TVbox完整版.json, tyuecode/TVBox-config/seed/TVbox精简成人版.json
-apilj.com	api	tyuecode/TVBox-config/seed/TVbox完整版.json, tyuecode/TVBox-config/seed/TVbox精简成人版.json
-apilsbzy1.com	api	tyuecode/TVBox-config/seed/TVbox完整版.json, tyuecode/TVBox-config/seed/TVbox精简成人版.json
-apiyutu.com	api	tyuecode/TVBox-config/seed/TVbox完整版.json, tyuecode/TVBox-config/seed/TVbox精简成人版.json
+apidanaizi.com	api	looomix/Box-Configs/api/tvbox.json, qianqikun/LunaTV-config/LunaTV-config.json
+apilj.com	api	qianqikun/LunaTV-config/LunaTV-config.json
+apilsbzy1.com	api	looomix/Box-Configs/api/tvbox.json, qianqikun/LunaTV-config/LunaTV-config.json
+apiyutu.com	api	looomix/Box-Configs/api/tvbox.json, qianqikun/LunaTV-config/LunaTV-config.json
 app.bfzyapi.com	api	Leingy/tvbox-config/tvbox.json
 appp.dsx.ac	api	520pt/qist-lunatv-config/LunaTV-config-all.json
 bd.jx.cn	playback	Leingy/tvbox-config/tvbox.json, lbr498462614/tvbox-config/tvbox-clean.json
-beiyong.slapibf.com	api	tyuecode/TVBox-config/seed/TVbox完整版.json, tyuecode/TVBox-config/seed/TVbox精简成人版.json
-bfzyapi.com	api	Leingy/tvbox-config/tvbox.json, jovian-zhibai/tvbox-sync-config/output/tvbox443.json, lbr498462614/tvbox-config/tvbox-clean.json, tyuecode/TVBox-config/seed/TVbox完整版.json, tyuecode/TVBox-config/seed/TVbox精简成人版.json
-caiji.dyttzyapi.com	api	Leingy/tvbox-config/tvbox.json, lbr498462614/tvbox-config/tvbox-clean.json, tyuecode/TVBox-config/seed/TVbox完整版.json, tyuecode/TVBox-config/seed/TVbox精简成人版.json
-caiji.kuaichezy.org	api	tyuecode/TVBox-config/seed/TVbox完整版.json
-caiji.maotaizy.cc	api	lbr498462614/tvbox-config/tvbox-clean.json, tyuecode/TVBox-config/seed/TVbox完整版.json, tyuecode/TVBox-config/seed/TVbox精简成人版.json
-caiji.moduapi.cc	api	520pt/qist-lunatv-config/LunaTV-config-all.json, 520pt/qist-lunatv-config/LunaTV-config.json, tyuecode/TVBox-config/seed/TVbox完整版.json, tyuecode/TVBox-config/seed/TVbox精简成人版.json
-caiji.semaozy.net	api	tyuecode/TVBox-config/seed/TVbox完整版.json
+beiyong.slapibf.com	api	qianqikun/LunaTV-config/LunaTV-config.json
+bfzyapi.com	api	Leingy/tvbox-config/tvbox.json, jovian-zhibai/tvbox-sync-config/output/tvbox443.json, lbr498462614/tvbox-config/tvbox-clean.json, qianqikun/LunaTV-config/LunaTV-config.json
+caiji.dbzy5.com	api	qianqikun/LunaTV-config/LunaTV-config.json
+caiji.diyizy.net	api	looomix/Box-Configs/api/tvbox.json
+caiji.dyttzyapi.com	api	Leingy/tvbox-config/tvbox.json, lbr498462614/tvbox-config/tvbox-clean.json, qianqikun/LunaTV-config/LunaTV-config.json
+caiji.kuaichezy.org	api	looomix/Box-Configs/api/tvbox.json, qianqikun/LunaTV-config/LunaTV-config.json
+caiji.maotaizy.cc	api	lbr498462614/tvbox-config/tvbox-clean.json, qianqikun/LunaTV-config/LunaTV-config.json
+caiji.moduapi.cc	api	520pt/qist-lunatv-config/LunaTV-config-all.json, 520pt/qist-lunatv-config/LunaTV-config.json, qianqikun/LunaTV-config/LunaTV-config.json
+caiji.semaozy.net	api	qianqikun/LunaTV-config/LunaTV-config.json
+caiji.xgzyapi.com	api	looomix/Box-Configs/api/tvbox.json
+cdn.dzzyapi.com	api	looomix/Box-Configs/api/tvbox.json
 cdn.jsdmirror.com	api	Leingy/tvbox-config/tvbox.json
-cj.lziapi.com	api	Leingy/tvbox-config/tvbox.json, jovian-zhibai/tvbox-sync-config/output/tvbox443.json, lbr498462614/tvbox-config/tvbox-clean.json, tyuecode/TVBox-config/seed/TVbox完整版.json, tyuecode/TVBox-config/seed/TVbox精简成人版.json
-cj.rycjapi.com	api	tyuecode/TVBox-config/seed/TVbox完整版.json, tyuecode/TVBox-config/seed/TVbox精简成人版.json
-cj.yayazy.net	api	tyuecode/TVBox-config/seed/TVbox完整版.json
-ckzy.me	api	tyuecode/TVBox-config/seed/TVbox完整版.json, tyuecode/TVBox-config/seed/TVbox精简成人版.json
+cj.ffzyapi.com	api	qianqikun/LunaTV-config/LunaTV-config.json
+cj.lzcaiji.com	api	qianqikun/LunaTV-config/LunaTV-config.json
+cj.lziapi.com	api	Leingy/tvbox-config/tvbox.json, jovian-zhibai/tvbox-sync-config/output/tvbox443.json, lbr498462614/tvbox-config/tvbox-clean.json, qianqikun/LunaTV-config/LunaTV-config.json
+cj.yayazy.net	api	looomix/Box-Configs/api/tvbox.json
+ckzy.me	api	looomix/Box-Configs/api/tvbox.json, qianqikun/LunaTV-config/LunaTV-config.json
+collect.wolongzyw.com	api	qianqikun/LunaTV-config/LunaTV-config.json
 d.kstore.space	api	Leingy/tvbox-config/tvbox.json
-dadiapi.com	api	tyuecode/TVBox-config/seed/TVbox完整版.json
-dbzy.tv	api	tyuecode/TVBox-config/seed/TVbox完整版.json, tyuecode/TVBox-config/seed/TVbox精简成人版.json
+dadiapi.com	api	qianqikun/LunaTV-config/LunaTV-config.json
 dduotv.com	api	520pt/qist-lunatv-config/LunaTV-config-all.json
 down.nigx.cn	playback	Leingy/tvbox-config/tvbox.json
 dyttandroid04-1372779881.cos.ap-shanghai.myqcloud.com	api	520pt/qist-lunatv-config/LunaTV-config-all.json
 epg.112114.xyz	image	Leingy/tvbox-config/tvbox.json, jovian-zhibai/tvbox-sync-config/output/tvbox443.json
 epg.pw	playback	520pt/qist-lunatv-config/LunaTV-config-all.json, 520pt/qist-lunatv-config/LunaTV-config.json
-ffzy.tv	api	520pt/qist-lunatv-config/LunaTV-config-all.json, 520pt/qist-lunatv-config/LunaTV-config.json, Leingy/tvbox-config/tvbox.json, lbr498462614/tvbox-config/tvbox-clean.json
-ffzy1.tv	api	Leingy/tvbox-config/tvbox.json, jovian-zhibai/tvbox-sync-config/output/tvbox443.json
-fhapi9.com	api	tyuecode/TVBox-config/seed/TVbox完整版.json, tyuecode/TVBox-config/seed/TVbox精简成人版.json
+ffzy.tv	api	520pt/qist-lunatv-config/LunaTV-config-all.json, 520pt/qist-lunatv-config/LunaTV-config.json, Leingy/tvbox-config/tvbox.json, lbr498462614/tvbox-config/tvbox-clean.json, looomix/Box-Configs/api/tvbox.json
+ffzy1.tv	api	Leingy/tvbox-config/tvbox.json, jovian-zhibai/tvbox-sync-config/output/tvbox443.json, looomix/Box-Configs/api/tvbox.json
+ffzy5.tv	api	looomix/Box-Configs/api/tvbox.json
+fhapi9.com	api	qianqikun/LunaTV-config/LunaTV-config.json
 files.catbox.moe	api	Leingy/tvbox-config/tvbox.json
 git.acwing.com	api	hkuc/tvbox-config/tv/0/Dong-learn9_tvbox2.json
 git.yylx.win	api	Leingy/tvbox-config/tvbox.json
 hhjx.hhplayer.com	playback	Leingy/tvbox-config/tvbox.json
-hhzyapi.com	api	Leingy/tvbox-config/tvbox.json, tyuecode/TVBox-config/seed/TVbox完整版.json, tyuecode/TVBox-config/seed/TVbox精简成人版.json
-hsckzy.xyz	api	tyuecode/TVBox-config/seed/TVbox完整版.json, tyuecode/TVBox-config/seed/TVbox精简成人版.json
+hhzyapi.com	api	Leingy/tvbox-config/tvbox.json, looomix/Box-Configs/api/tvbox.json, qianqikun/LunaTV-config/LunaTV-config.json
+hongniuzy2.com	api	looomix/Box-Configs/api/tvbox.json
+hsckzy.xyz	api	qianqikun/LunaTV-config/LunaTV-config.json
+hsckzy888.com	api	looomix/Box-Configs/api/tvbox.json
 hshw-dts.videocc.net	playback	manual:user-request
 huayong.net	playback	Leingy/tvbox-config/tvbox.json, lbr498462614/tvbox-config/tvbox-clean.json
-ikunzyapi.com	api	Leingy/tvbox-config/tvbox.json, hkuc/tvbox-config/tv/0/Dong-learn9_tvbox2.json, tyuecode/TVBox-config/seed/TVbox完整版.json, tyuecode/TVBox-config/seed/TVbox精简成人版.json
-iqiyizyapi.com	api	tyuecode/TVBox-config/seed/TVbox完整版.json, tyuecode/TVBox-config/seed/TVbox精简成人版.json
+huyazy.net	api	looomix/Box-Configs/api/tvbox.json
+ikunzyapi.com	api	Leingy/tvbox-config/tvbox.json, hkuc/tvbox-config/tv/0/Dong-learn9_tvbox2.json, looomix/Box-Configs/api/tvbox.json, qianqikun/LunaTV-config/LunaTV-config.json
+iqiyizyapi.com	api	qianqikun/LunaTV-config/LunaTV-config.json
 jiejie.uk	playback	Leingy/tvbox-config/tvbox.json
 jihulab.com	api	Leingy/tvbox-config/tvbox.json, jovian-zhibai/tvbox-sync-config/output/tvbox443.json
-jinyingzy.com	api	lbr498462614/tvbox-config/tvbox-clean.json, tyuecode/TVBox-config/seed/TVbox完整版.json, tyuecode/TVBox-config/seed/TVbox精简成人版.json
-jkunzyapi.com	api	tyuecode/TVBox-config/seed/TVbox完整版.json, tyuecode/TVBox-config/seed/TVbox精简成人版.json
-jszyapi.com	api	520pt/qist-lunatv-config/LunaTV-config-all.json, 520pt/qist-lunatv-config/LunaTV-config.json, Leingy/tvbox-config/tvbox.json, lbr498462614/tvbox-config/tvbox-clean.json, tyuecode/TVBox-config/seed/TVbox完整版.json, tyuecode/TVBox-config/seed/TVbox精简成人版.json
+jinyingzy.com	api	lbr498462614/tvbox-config/tvbox-clean.json, looomix/Box-Configs/api/tvbox.json, qianqikun/LunaTV-config/LunaTV-config.json
+jipinvip1.com	api	looomix/Box-Configs/api/tvbox.json
+jkunzyapi.com	api	looomix/Box-Configs/api/tvbox.json, qianqikun/LunaTV-config/LunaTV-config.json
+json.xingba222.com	api	looomix/Box-Configs/api/tvbox.json
+jszyapi.com	api	520pt/qist-lunatv-config/LunaTV-config-all.json, 520pt/qist-lunatv-config/LunaTV-config.json, Leingy/tvbox-config/tvbox.json, lbr498462614/tvbox-config/tvbox-clean.json, looomix/Box-Configs/api/tvbox.json, qianqikun/LunaTV-config/LunaTV-config.json
+jszyapicj.com	api	looomix/Box-Configs/api/tvbox.json
 jx.777jiexi.com	playback	Leingy/tvbox-config/tvbox.json
 jx.77flv.cc	playback	Leingy/tvbox-config/tvbox.json, lbr498462614/tvbox-config/tvbox-clean.json
 jx.aidouer.net	playback	Leingy/tvbox-config/tvbox.json
@@ -87,13 +108,14 @@ jx.m3u8.pw	playback	Leingy/tvbox-config/tvbox.json, lbr498462614/tvbox-config/tv
 jx.m3u8.tv	playback	Leingy/tvbox-config/tvbox.json, lbr498462614/tvbox-config/tvbox-clean.json
 jx.nnxv.cn	playback	Leingy/tvbox-config/tvbox.json, lbr498462614/tvbox-config/tvbox-clean.json
 jx.wujinkk.com	playback	Leingy/tvbox-config/tvbox.json, lbr498462614/tvbox-config/tvbox-clean.json
-jx.xmflv.com	playback	Leingy/tvbox-config/tvbox.json, hkuc/tvbox-config/tv/0/Dong-learn9_tvbox2.json, jovian-zhibai/tvbox-sync-config/output/tvbox443.json, lbr498462614/tvbox-config/tvbox-clean.json, tyuecode/TVBox-config/seed/TVbox完整版.json, tyuecode/TVBox-config/seed/TVbox精简成人版.json
+jx.xmflv.com	playback	Leingy/tvbox-config/tvbox.json, hkuc/tvbox-config/tv/0/Dong-learn9_tvbox2.json, jovian-zhibai/tvbox-sync-config/output/tvbox443.json, lbr498462614/tvbox-config/tvbox-clean.json
 jx.xyflv.cc	playback	Leingy/tvbox-config/tvbox.json
 jx.xymp4.cc	playback	Leingy/tvbox-config/tvbox.json, lbr498462614/tvbox-config/tvbox-clean.json
 jx.yparse.com	playback	Leingy/tvbox-config/tvbox.json, lbr498462614/tvbox-config/tvbox-clean.json
-jyzyapi.com	api	lbr498462614/tvbox-config/tvbox-clean.json
+jyzyapi.com	api	lbr498462614/tvbox-config/tvbox-clean.json, looomix/Box-Configs/api/tvbox.json, qianqikun/LunaTV-config/LunaTV-config.json
 lanyingjisu.oss-cn-wuhan-lr.aliyuncs.com	api	520pt/qist-lunatv-config/LunaTV-config-all.json
-lbapi9.com	api	tyuecode/TVBox-config/seed/TVbox完整版.json, tyuecode/TVBox-config/seed/TVbox精简成人版.json
+lbapi9.com	api	qianqikun/LunaTV-config/LunaTV-config.json
+lbapiby.com	api	qianqikun/LunaTV-config/LunaTV-config.json
 libvio.host	api	520pt/qist-lunatv-config/LunaTV-config-all.json
 live.fanmingming.com	image	hkuc/tvbox-config/tv/0/Dong-learn9_tvbox2.json
 live.zbds.top	playback	520pt/qist-lunatv-config/LunaTV-config-all.json, 520pt/qist-lunatv-config/LunaTV-config.json
@@ -102,13 +124,13 @@ lzzyapi.com	api	520pt/qist-lunatv-config/LunaTV-config-all.json, 520pt/qist-luna
 m.789bh.com	playback	Leingy/tvbox-config/tvbox.json
 m.cfkj86.com	playback	hkuc/tvbox-config/tv/0/Dong-learn9_tvbox2.json
 m.ting15.com	api	520pt/qist-lunatv-config/LunaTV-config-all.json
-m3u8.apiyhzy.com	api	tyuecode/TVBox-config/seed/TVbox完整版.json, tyuecode/TVBox-config/seed/TVbox精简成人版.json
-mozhuazy.com	api	tyuecode/TVBox-config/seed/TVbox完整版.json, tyuecode/TVBox-config/seed/TVbox精简成人版.json
+m3u8.apiyhzy.com	api	qianqikun/LunaTV-config/LunaTV-config.json
+madouse.la	api	looomix/Box-Configs/api/tvbox.json
 mv.wogg.link	api	Leingy/tvbox-config/tvbox.json, jovian-zhibai/tvbox-sync-config/output/tvbox443.json
-naixxzy.com	api	tyuecode/TVBox-config/seed/TVbox完整版.json, tyuecode/TVBox-config/seed/TVbox精简成人版.json
+naixxzy.com	api	qianqikun/LunaTV-config/LunaTV-config.json
 ntfeiyu.com	api	520pt/qist-lunatv-config/LunaTV-config-all.json
 okjx.cc	playback	Leingy/tvbox-config/tvbox.json, lbr498462614/tvbox-config/tvbox-clean.json
-p2100.net	api	tyuecode/TVBox-config/seed/TVbox完整版.json, tyuecode/TVBox-config/seed/TVbox精简成人版.json
+p2100.net	api	qianqikun/LunaTV-config/LunaTV-config.json
 pan.qiaoji8.com	playback	Leingy/tvbox-config/tvbox.json
 pan.quark.cn	api	Leingy/tvbox-config/tvbox.json
 pandown.pro	playback	Leingy/tvbox-config/tvbox.json, lbr498462614/tvbox-config/tvbox-clean.json
@@ -117,73 +139,82 @@ play.dyttzyv.com	playback	manual:user-request
 pomo.mom	api	520pt/qist-lunatv-config/LunaTV-config-all.json
 sd.sduc.live	api	520pt/qist-lunatv-config/LunaTV-config-all.json
 sdapi.wjwyms.com	api	520pt/qist-lunatv-config/LunaTV-config-all.json
-sdzyapi.com	api	Leingy/tvbox-config/tvbox.json, lbr498462614/tvbox-config/tvbox-clean.json
+sdzyapi.com	api	Leingy/tvbox-config/tvbox.json, lbr498462614/tvbox-config/tvbox-clean.json, looomix/Box-Configs/api/tvbox.json
 seedog.cc	api	520pt/qist-lunatv-config/LunaTV-config-all.json
-shayuapi.com	api	tyuecode/TVBox-config/seed/TVbox完整版.json, tyuecode/TVBox-config/seed/TVbox精简成人版.json
-subocaiji.com	api	tyuecode/TVBox-config/seed/TVbox完整版.json, tyuecode/TVBox-config/seed/TVbox精简成人版.json
+shandianzy.com	api	looomix/Box-Configs/api/tvbox.json
+shayuapi.com	api	qianqikun/LunaTV-config/LunaTV-config.json
+siwazyw.tv	api	qianqikun/LunaTV-config/LunaTV-config.json
+slapibf.com	api	looomix/Box-Configs/api/tvbox.json
+subocaiji.com	api	qianqikun/LunaTV-config/LunaTV-config.json
 subocj.com	api	lbr498462614/tvbox-config/tvbox-clean.json
 subozy.com	api	lbr498462614/tvbox-config/tvbox-clean.json
-suoniapi.com	api	Leingy/tvbox-config/tvbox.json, jovian-zhibai/tvbox-sync-config/output/tvbox443.json, lbr498462614/tvbox-config/tvbox-clean.json, tyuecode/TVBox-config/seed/TVbox完整版.json
-suonizy.com	api	520pt/qist-lunatv-config/LunaTV-config-all.json
+suoniapi.com	api	Leingy/tvbox-config/tvbox.json, jovian-zhibai/tvbox-sync-config/output/tvbox443.json, lbr498462614/tvbox-config/tvbox-clean.json, looomix/Box-Configs/api/tvbox.json, qianqikun/LunaTV-config/LunaTV-config.json
+suonizy.com	api	520pt/qist-lunatv-config/LunaTV-config-all.json, looomix/Box-Configs/api/tvbox.json
+suonizy.net	api	looomix/Box-Configs/api/tvbox.json
 szyyds.cn	api	Leingy/tvbox-config/tvbox.json
 taopianapi.com	api	Leingy/tvbox-config/tvbox.json, lbr498462614/tvbox-config/tvbox-clean.json
-thzy1.me	api	tyuecode/TVBox-config/seed/TVbox完整版.json, tyuecode/TVBox-config/seed/TVbox精简成人版.json
+thzy1.me	api	qianqikun/LunaTV-config/LunaTV-config.json
 tv.yydsys.top	api	520pt/qist-lunatv-config/LunaTV-config-all.json
-tyyszy.com	api	520pt/qist-lunatv-config/LunaTV-config-all.json, Leingy/tvbox-config/tvbox.json, lbr498462614/tvbox-config/tvbox-clean.json, tyuecode/TVBox-config/seed/TVbox完整版.json, tyuecode/TVBox-config/seed/TVbox精简成人版.json
+tyyszy.com	api	520pt/qist-lunatv-config/LunaTV-config-all.json, Leingy/tvbox-config/tvbox.json, lbr498462614/tvbox-config/tvbox-clean.json, looomix/Box-Configs/api/tvbox.json, qianqikun/LunaTV-config/LunaTV-config.json
+tyyszyapi.com	api	looomix/Box-Configs/api/tvbox.json
 up.mediy.cn	image	Leingy/tvbox-config/tvbox.json
 v.rbotv.cn	api	520pt/qist-lunatv-config/LunaTV-config-all.json
 video.adminqt.cn	api	Leingy/tvbox-config/tvbox.json
 vip.lianfaka.com	playback	Leingy/tvbox-config/tvbox.json
+vnzyz.com	api	looomix/Box-Configs/api/tvbox.json
 w.junce.dpdns.org	image	Leingy/tvbox-config/tvbox.json
 web.zzdj.cc	api	Leingy/tvbox-config/tvbox.json
-wolongzyw.com	api	tyuecode/TVBox-config/seed/TVbox完整版.json, tyuecode/TVBox-config/seed/TVbox精简成人版.json
+wolongzyw.com	api	qianqikun/LunaTV-config/LunaTV-config.json
+ww96.taiee.xyz	api	looomix/Box-Configs/api/tvbox.json
 www.75avi.com	api	520pt/qist-lunatv-config/LunaTV-config-all.json
 www.8090g.cn	playback	Leingy/tvbox-config/tvbox.json
 www.ckplayer.vip	playback	Leingy/tvbox-config/tvbox.json, lbr498462614/tvbox-config/tvbox-clean.json
 www.cttv.vip	api	jovian-zhibai/tvbox-sync-config/config/sources.json
 www.dora-video.cn	api	520pt/qist-lunatv-config/LunaTV-config-all.json
 www.feisuzyapi.com	api	Leingy/tvbox-config/tvbox.json
+www.gdlsp.com	api	looomix/Box-Configs/api/tvbox.json
 www.hdmoli.com	api	520pt/qist-lunatv-config/LunaTV-config-all.json
-www.heiliaozyapi.com	api	tyuecode/TVBox-config/seed/TVbox完整版.json, tyuecode/TVBox-config/seed/TVbox精简成人版.json
 www.hjzhencai.top	api	520pt/qist-lunatv-config/LunaTV-config-all.json
 www.hktvyun.com	api	Leingy/tvbox-config/tvbox.json
-www.hongniuzy2.com	api	Leingy/tvbox-config/tvbox.json, lbr498462614/tvbox-config/tvbox-clean.json, tyuecode/TVBox-config/seed/TVbox完整版.json, tyuecode/TVBox-config/seed/TVbox精简成人版.json
-www.huyaapi.com	api	Leingy/tvbox-config/tvbox.json, lbr498462614/tvbox-config/tvbox-clean.json, tyuecode/TVBox-config/seed/TVbox完整版.json
-www.jingpinx.com	api	tyuecode/TVBox-config/seed/TVbox完整版.json, tyuecode/TVBox-config/seed/TVbox精简成人版.json
+www.hongniuzy2.com	api	Leingy/tvbox-config/tvbox.json, lbr498462614/tvbox-config/tvbox-clean.json, looomix/Box-Configs/api/tvbox.json, qianqikun/LunaTV-config/LunaTV-config.json
+www.huyaapi.com	api	Leingy/tvbox-config/tvbox.json, lbr498462614/tvbox-config/tvbox-clean.json, looomix/Box-Configs/api/tvbox.json, qianqikun/LunaTV-config/LunaTV-config.json
+www.jingpinx.com	api	qianqikun/LunaTV-config/LunaTV-config.json
+www.jisuziyuan.com	api	looomix/Box-Configs/api/tvbox.json
 www.kuqimv.com	playback	Leingy/tvbox-config/tvbox.json
-www.kxgav.com	api	tyuecode/TVBox-config/seed/TVbox完整版.json
-www.mdzyapi.com	api	lbr498462614/tvbox-config/tvbox-clean.json, tyuecode/TVBox-config/seed/TVbox完整版.json, tyuecode/TVBox-config/seed/TVbox精简成人版.json
+www.kxgav.com	api	looomix/Box-Configs/api/tvbox.json, qianqikun/LunaTV-config/LunaTV-config.json
+www.mdzyapi.com	api	lbr498462614/tvbox-config/tvbox-clean.json, qianqikun/LunaTV-config/LunaTV-config.json
 www.mochadj.com	api	520pt/qist-lunatv-config/LunaTV-config-all.json
-www.msnii.com	api	tyuecode/TVBox-config/seed/TVbox完整版.json
+www.msnii.com	api	looomix/Box-Configs/api/tvbox.json, qianqikun/LunaTV-config/LunaTV-config.json
 www.pangujiexi.com	playback	Leingy/tvbox-config/tvbox.json
-www.pgxdy.com	api	tyuecode/TVBox-config/seed/TVbox完整版.json
+www.pgxdy.com	api	looomix/Box-Configs/api/tvbox.json, qianqikun/LunaTV-config/LunaTV-config.json
 www.playm3u8.cn	playback	Leingy/tvbox-config/tvbox.json, lbr498462614/tvbox-config/tvbox-clean.json
 www.pouyun.com	playback	Leingy/tvbox-config/tvbox.json
 www.wogg.live	api	520pt/qist-lunatv-config/LunaTV-config-all.json
 www.xb6v.com	api	520pt/qist-lunatv-config/LunaTV-config-all.json
-www.xiangjiaozyw.com	api	tyuecode/TVBox-config/seed/TVbox完整版.json
-www.xxibaozyw.com	api	tyuecode/TVBox-config/seed/TVbox完整版.json
+www.xrbsp.com	api	looomix/Box-Configs/api/tvbox.json
+www.xxibaozyw.com	api	qianqikun/LunaTV-config/LunaTV-config.json
 www.xyflv.cc	playback	Leingy/tvbox-config/tvbox.json, lbr498462614/tvbox-config/tvbox-clean.json
 www.yemu.xyz	playback	Leingy/tvbox-config/tvbox.json, lbr498462614/tvbox-config/tvbox-clean.json
+www.yyzywcj.com	api	qianqikun/LunaTV-config/LunaTV-config.json
 www.zxfmj.com	api	520pt/qist-lunatv-config/LunaTV-config-all.json
-wwzy.tv	api	tyuecode/TVBox-config/seed/TVbox完整版.json, tyuecode/TVBox-config/seed/TVbox精简成人版.json
+wwzy.tv	api	qianqikun/LunaTV-config/LunaTV-config.json
 xhban.xyz	api	520pt/qist-lunatv-config/LunaTV-config-all.json
 xhww.fun	playback	hkuc/tvbox-config/tv/0/Dong-learn9_tvbox2.json
 xhztv.top	api	Leingy/tvbox-config/tvbox.json
 xiguazy.tv	api	lbr498462614/tvbox-config/tvbox-clean.json
-xingba222.com	api	tyuecode/TVBox-config/seed/TVbox完整版.json
+xingba111.com	api	qianqikun/LunaTV-config/LunaTV-config.json
 xinlanyinghb.oss-cn-wuhan-lr.aliyuncs.com	api	520pt/qist-lunatv-config/LunaTV-config-all.json
 xiuxiu-pro.meitudata.com	image	Leingy/tvbox-config/tvbox.json
 xkykmovie.com	api	520pt/qist-lunatv-config/LunaTV-config-all.json
 xn--ihqu10cn4c.xn--z7x900a.live	playback	Leingy/tvbox-config/tvbox.json
 xpgandroid03-1372779881.cos.ap-beijing.myqcloud.com	api	520pt/qist-lunatv-config/LunaTV-config-all.json
 xsayang.fun	api	520pt/qist-lunatv-config/LunaTV-config-all.json
-xsd.sdzyapi.com	api	tyuecode/TVBox-config/seed/TVbox完整版.json
+xsd.sdzyapi.com	api	looomix/Box-Configs/api/tvbox.json, qianqikun/LunaTV-config/LunaTV-config.json
 xunlei8.me	api	520pt/qist-lunatv-config/LunaTV-config-all.json
 yemu.xyz	playback	Leingy/tvbox-config/tvbox.json, lbr498462614/tvbox-config/tvbox-clean.json
 ylu.cc	playback	Leingy/tvbox-config/tvbox.json, lbr498462614/tvbox-config/tvbox-clean.json
 yparse.ik9.cc	playback	Leingy/tvbox-config/tvbox.json, lbr498462614/tvbox-config/tvbox-clean.json
 ys.cxkjg.cn	api	lbr498462614/tvbox-config/tvbox-clean.json
 ys.vidz.asia	api	520pt/qist-lunatv-config/LunaTV-config-all.json
-zuidazy.me	api	tyuecode/TVBox-config/seed/TVbox完整版.json
+zuidazy.me	api	looomix/Box-Configs/api/tvbox.json, qianqikun/LunaTV-config/LunaTV-config.json
 zy.qiaoji8.com	playback	Leingy/tvbox-config/tvbox.json, lbr498462614/tvbox-config/tvbox-clean.json
