@@ -1,9 +1,10 @@
 # Public source configuration records (no credentials or tokens)
 manual	playback	play.dyttzyv.com	user-request
 manual	playback	hshw-dts.videocc.net	user-request
+ok	520pt/qist-lunatv-config	LunaTV-config-all.json	https://api.github.com/repos/520pt/qist-lunatv-config/contents/LunaTV-config-all.json?ref=main
+ok	520pt/qist-lunatv-config	LunaTV-config.json	https://api.github.com/repos/520pt/qist-lunatv-config/contents/LunaTV-config.json?ref=main
 ok	Leingy/tvbox-config	tvbox.json	https://api.github.com/repos/Leingy/tvbox-config/contents/tvbox.json?ref=main
 ok	Lightconer/tvbox-ysc-config	config/sources.json	https://api.github.com/repos/Lightconer/tvbox-ysc-config/contents/config/sources.json?ref=main
-ok	a9444914-prog/tvbox-config	config.json	https://api.github.com/repos/a9444914-prog/tvbox-config/contents/config.json?ref=main
 ok	aa3151036158/tvbox-config	config/sources.json	https://api.github.com/repos/aa3151036158/tvbox-config/contents/config/sources.json?ref=main
 ok	freeformgrit/tvbox-config	config/sources.json	https://api.github.com/repos/freeformgrit/tvbox-config/contents/config/sources.json?ref=main
 ok	hkuc/tvbox-config	tv/0/Dong-learn9_tvbox2.json	https://api.github.com/repos/hkuc/tvbox-config/contents/tv/0/Dong-learn9_tvbox2.json?ref=main
