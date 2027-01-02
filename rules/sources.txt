@@ -5,11 +5,11 @@ ok	520pt/qist-lunatv-config	LunaTV-config-all.json	https://api.github.com/repos/
 ok	520pt/qist-lunatv-config	LunaTV-config.json	https://api.github.com/repos/520pt/qist-lunatv-config/contents/LunaTV-config.json?ref=main
 ok	Leingy/tvbox-config	tvbox.json	https://api.github.com/repos/Leingy/tvbox-config/contents/tvbox.json?ref=main
 ok	Lightconer/tvbox-ysc-config	config/sources.json	https://api.github.com/repos/Lightconer/tvbox-ysc-config/contents/config/sources.json?ref=main
+ok	Xboy1101/tvbox-config	tvbox-cy-fei.json	https://api.github.com/repos/Xboy1101/tvbox-config/contents/tvbox-cy-fei.json?ref=main
+ok	Xboy1101/tvbox-config	tvbox-osc-config-fei.json	https://api.github.com/repos/Xboy1101/tvbox-config/contents/tvbox-osc-config-fei.json?ref=main
 ok	aa3151036158/tvbox-config	config/sources.json	https://api.github.com/repos/aa3151036158/tvbox-config/contents/config/sources.json?ref=main
 ok	freeformgrit/tvbox-config	config/sources.json	https://api.github.com/repos/freeformgrit/tvbox-config/contents/config/sources.json?ref=main
 ok	hkuc/tvbox-config	tv/0/Dong-learn9_tvbox2.json	https://api.github.com/repos/hkuc/tvbox-config/contents/tv/0/Dong-learn9_tvbox2.json?ref=main
-ok	joneylee1978-lab/my-tvbox-config	tvbox_test.json	https://api.github.com/repos/joneylee1978-lab/my-tvbox-config/contents/tvbox_test.json?ref=main
-ok	joneylee1978-lab/my-tvbox-config	tvbox_windows_http_only.json	https://api.github.com/repos/joneylee1978-lab/my-tvbox-config/contents/tvbox_windows_http_only.json?ref=main
 ok	jovian-zhibai/tvbox-sync-config	config/sources.json	https://api.github.com/repos/jovian-zhibai/tvbox-sync-config/contents/config/sources.json?ref=main
 ok	jovian-zhibai/tvbox-sync-config	output/tvbox443.json	https://api.github.com/repos/jovian-zhibai/tvbox-sync-config/contents/output/tvbox443.json?ref=main
 ok	junhong044/tvbox-ysc-config	config/sources.json	https://api.github.com/repos/junhong044/tvbox-ysc-config/contents/config/sources.json?ref=main
